@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "WL202-R211-01",
+      "section": "15.3",
+      "category": "Combat",
+      "title": "Incomplete aiming permits penalised attack",
+      "definition": "Failure to satisfy aiming conditions applies an accuracy penalty rather than prohibiting an otherwise completed attack.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "system": "Wing Leader",
+      "edition": "v2.0.2 (2016)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL202-R211-02",
+      "section": "15.3",
+      "category": "Combat",
+      "title": "Completed profile gates payload release",
+      "definition": "A squadron may abandon its attack profile, but release requires completion of that profile.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "system": "Wing Leader",
+      "edition": "v2.0.2 (2016)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL202-R211-03",
+      "section": "15.3",
+      "category": "Movement",
+      "title": "Attack profile suspends evasion",
+      "definition": "During a turn spent flying an attack profile, the bomber loses access to evasion.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "system": "Wing Leader",
+      "edition": "v2.0.2 (2016)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL202-R211-04",
+      "section": "15.3.2",
+      "category": "Combat",
+      "title": "Dive threshold excludes air combat participation",
+      "definition": "A qualifying dive of at least two altitude levels during this profile excludes the squadron from air combat for that turn.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "system": "Wing Leader",
+      "edition": "v2.0.2 (2016)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL202-R211-05",
+      "section": "15.3.5.1",
+      "category": "Movement",
+      "title": "Aiming speed restriction with delayed expiry",
+      "definition": "Slow torpedo aiming limits movement to one point per turn; the restriction ends at the next turn’s movement phase after attack.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "system": "Wing Leader",
+      "edition": "v2.0.2 (2016)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WL202-R211-01",
+      "target": "WL202-R211-02",
+      "predicate": "combines_with",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "section": "15.3–15.3.2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "WL202-R211-02",
+      "target": "WL202-R211-01",
+      "predicate": "combines_with",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "section": "15.3–15.3.2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "WL202-R211-03",
+      "target": "WL202-R211-04",
+      "predicate": "combines_with",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "section": "15.3–15.3.2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "WL202-R211-04",
+      "target": "WL202-R211-03",
+      "predicate": "combines_with",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/wingleader/WL2_Rulebook_2-0-2.pdf",
+      "section": "15.3–15.3.2",
+      "status": "candidate relationship"
+    }
+  ]
+}
