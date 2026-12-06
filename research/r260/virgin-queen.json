@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "VQ-R260-01",
+      "section": "17.3",
+      "category": "Resources",
+      "title": "Delayed naval replacement pool",
+      "definition": "Destroyed ships become available for construction in the following turn rather than immediately.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R260-02",
+      "section": "17.3",
+      "category": "Resources",
+      "title": "Technology bypasses naval replacement delay",
+      "definition": "The Dry Dock science benefit permits immediate replacement of lost major-power naval units.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R260-03",
+      "section": "17.4",
+      "category": "Deployment",
+      "title": "Infrastructure-dependent expedition damage",
+      "definition": "Ottoman expeditions enter play damaged unless the Suez Canal has been constructed.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R260-04",
+      "section": "17.4",
+      "category": "Force Building",
+      "title": "First sponsor claims shared captain",
+      "definition": "Either eligible faction can recruit a shared captain, with priority determined by first sponsorship.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R260-05",
+      "section": "16.3",
+      "category": "Combat",
+      "title": "Failed landing battle destroys transported force",
+      "definition": "Losing combat at the destination port removes the transported troops and captures their army leaders.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=24",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R260-06",
+      "section": "16.4",
+      "category": "Combat",
+      "title": "Piracy defence resolves before raid yield",
+      "definition": "Defensive losses are applied before surviving raiders determine their piracy dice.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=24",
+      "system": "Virgin Queen",
+      "edition": "2012 rules PDF (edition label unverified)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VQ-R260-01",
+      "target": "VQ-R260-02",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "section": "17.3",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R260-02",
+      "target": "VQ-R260-01",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf#page=26",
+      "section": "17.3",
+      "status": "candidate relationship"
+    }
+  ]
+}
