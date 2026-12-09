@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HB-CW-R307-01",
+      "category": "Deployment",
+      "title": "First real contact collapses alternative fleet columns",
+      "definition": "Revealing a genuine vessel concentrates the remaining possible formation behind that contact and returns other column markers to the draw pool.",
+      "section": "p. 13, Warship v Warship",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=13",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R307-02",
+      "category": "Deployment",
+      "title": "Dummy reveal triggers real-vessel substitution",
+      "definition": "After the fleet column is established, revealing a dummy in that column triggers draws from the pool until a genuine vessel replaces it.",
+      "section": "p. 13, Warship v Warship",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=13",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R307-03",
+      "category": "Morale",
+      "title": "Fleet withdrawal combines damage and firing incapacity",
+      "definition": "The entire automated formation disengages once half its vessels have exhausted damage capacity or cannot shoot.",
+      "section": "p. 13, Warship v Warship",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=13",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HB-CW-R307-01",
+      "target": "HB-CW-R307-02",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=13",
+      "section": "p. 13, Warship v Warship",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB-CW-R307-02",
+      "target": "HB-CW-R307-01",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=13",
+      "section": "p. 13, Warship v Warship",
+      "status": "candidate relationship"
+    }
+  ]
+}
