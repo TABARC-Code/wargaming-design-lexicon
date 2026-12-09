@@ -1,0 +1,77 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HB-CW-R306-01",
+      "category": "Observation",
+      "title": "Firing reduces observation target capacity",
+      "definition": "A vessel using its guns can attempt to detect only one nearby marker rather than two.",
+      "section": "p. 4, Observation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R306-02",
+      "category": "Observation",
+      "title": "Receding silent contact loses observation",
+      "definition": "At turn end a contact is lost if the target increased separation without firing its guns.",
+      "section": "p. 4, Observation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R306-03",
+      "category": "Observation",
+      "title": "Historical contact grants reacquisition bonus",
+      "definition": "A target detected earlier by friendly forces remains easier to detect even after current observation is lost.",
+      "section": "p. 4, Observation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R306-04",
+      "category": "Observation",
+      "title": "Observer speed degrades detection",
+      "definition": "Detection becomes harder when the observing vessel exceeds half its maximum speed.",
+      "section": "p. 4, Observation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB-CW-R306-05",
+      "category": "Observation",
+      "title": "Daylight bypasses observation test",
+      "definition": "Daylight conditions remove the requirement for a detection roll.",
+      "section": "p. 4, Observation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "system": "WW2 Coastal Warfare (Richard Bradley)",
+      "edition": "Version 2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HB-CW-R306-02",
+      "target": "HB-CW-R306-03",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "section": "p. 4, Observation",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB-CW-R306-03",
+      "target": "HB-CW-R306-02",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=4",
+      "section": "p. 4, Observation",
+      "status": "candidate relationship"
+    }
+  ]
+}
