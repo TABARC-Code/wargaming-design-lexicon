@@ -1,0 +1,142 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "VQ-R261-01",
+      "section": "2.5",
+      "category": "Movement",
+      "title": "Ownership-gated inland waterway",
+      "definition": "Port control permits use of an inland connection for movement and communications.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-02",
+      "section": "2.5",
+      "category": "Movement",
+      "title": "Action-specific inland connectivity",
+      "definition": "Religious conversion can cross the inland connection regardless of port control.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-03",
+      "section": "2.5",
+      "category": "Movement",
+      "title": "Pass blocks interception but permits retreat",
+      "definition": "Mountain connections prevent interception while remaining available for retreat and battle avoidance.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-04",
+      "section": "2.5",
+      "category": "Movement",
+      "title": "Regional vessel-class effectiveness",
+      "definition": "Sea region modifies effectiveness differently for galleons, galleys and corsairs.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-05",
+      "section": "2.5",
+      "category": "Movement",
+      "title": "Controlled port bridges disconnected sea zones",
+      "definition": "A controlled dual-zone port permits transit between otherwise disconnected seas using separate movement actions.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-06",
+      "section": "2.6",
+      "category": "Movement",
+      "title": "Direction-dependent navigation risk",
+      "definition": "Expeditions travelling against trade winds must pass a navigation test.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-07",
+      "section": "2.6",
+      "category": "Movement",
+      "title": "Bidirectional hazardous passage test",
+      "definition": "Dangerous ocean crossings require navigation testing in either direction.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VQ-R261-08",
+      "section": "2.6",
+      "category": "Movement",
+      "title": "Non-adjacent hazardous travel connection",
+      "definition": "Designated dangerous passages connect ocean regions that need not share a map boundary.",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "system": "Virgin Queen",
+      "edition": "2011 copyright rules manual",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VQ-R261-01",
+      "target": "VQ-R261-02",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R261-02",
+      "target": "VQ-R261-01",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R261-06",
+      "target": "VQ-R261-07",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.6",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R261-07",
+      "target": "VQ-R261-06",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.6",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R261-07",
+      "target": "VQ-R261-08",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.6",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "VQ-R261-08",
+      "target": "VQ-R261-07",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/VQ_Rules_Final_Lo-Res.pdf",
+      "section": "2.6",
+      "status": "candidate relationship"
+    }
+  ]
+}
