@@ -1,0 +1,300 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HB19-R305-01",
+      "title": "Leader-specific loyalty",
+      "category": "Command",
+      "definition": "Loyalty is assessed relative to the particular commander.",
+      "section": "p. 4",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=4",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-02",
+      "title": "Visual group cohesion",
+      "category": "Movement",
+      "definition": "Each member seeks visual contact with another member.",
+      "section": "p. 4",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=4",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-03",
+      "title": "Attrition-gated consolidation",
+      "category": "Force Building",
+      "definition": "Groups of three or fewer may merge with similar troops.",
+      "section": "p. 4",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=4",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-04",
+      "title": "Shared risk resolution",
+      "category": "Morale",
+      "definition": "One risk-table result governs behaviour and morale.",
+      "section": "p. 7",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=7",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-05",
+      "title": "Selective command override",
+      "category": "Command",
+      "definition": "Commanded figures disregard designated movement and shooting instructions, retaining other effects.",
+      "section": "p. 7",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=7",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-06",
+      "title": "Conditional platoon movement inheritance",
+      "category": "Movement",
+      "definition": "Nearby formed groups with nearby leadership follow the first moving group under designated orders.",
+      "section": "p. 7",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=7",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-07",
+      "title": "Gallop recovery interval",
+      "category": "Movement",
+      "definition": "Two galloping turns require a subsequent walking turn.",
+      "section": "p. 9",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=9",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-08",
+      "title": "Speed-dependent turning frequency",
+      "category": "Movement",
+      "definition": "Galloping halves permitted turning frequency relative to movement fractions.",
+      "section": "p. 9",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=9",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-09",
+      "title": "Modified contest with natural injury roll",
+      "category": "Combat",
+      "definition": "Modified scores determine victory; natural winning rolls determine injury.",
+      "section": "p. 12",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=12",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-10",
+      "title": "Proportional dummy markers",
+      "category": "Deployment",
+      "definition": "Solo opposition receives one dummy marker per two genuine markers.",
+      "section": "p. 12",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=12",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-11",
+      "title": "Recursive subordinate delegation",
+      "category": "Command",
+      "definition": "Activated subordinate leaders extend command coverage and contribute command dice.",
+      "section": "p. 5",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-12",
+      "title": "Loyalty-dependent activation cost",
+      "category": "Activation",
+      "definition": "Disloyal or routing figures cost twice the loyal rate.",
+      "section": "p. 5",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-13",
+      "title": "Atomic group activation",
+      "category": "Activation",
+      "definition": "Incomplete command coverage or allocation leaves the entire group uncommanded.",
+      "section": "p. 5",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-14",
+      "title": "Terrain-dependent command radius",
+      "category": "Command",
+      "definition": "Enclosed terrain halves command reach.",
+      "section": "p. 5",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-15",
+      "title": "Accumulated artillery labour",
+      "category": "Resources",
+      "definition": "Gun readiness requires accumulated crew-turn contributions.",
+      "section": "p. 11",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-16",
+      "title": "Weapon-specific crew contribution ceiling",
+      "category": "Resources",
+      "definition": "Gun type limits simultaneous contributing crew.",
+      "section": "p. 11",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-17",
+      "title": "Discharge clears loading surplus",
+      "category": "Resources",
+      "definition": "Firing prevents carrying unused loading progress forward.",
+      "section": "p. 11",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R305-18",
+      "title": "Artillery breaks shared behaviour resolution",
+      "category": "Morale",
+      "definition": "Shelled formed troops resolve behaviour separately by group.",
+      "section": "p. 11",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HB19-R305-01",
+      "target": "HB19-R305-12",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-12",
+      "target": "HB19-R305-01",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-04",
+      "target": "HB19-R305-05",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=7",
+      "section": "p. 7",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-05",
+      "target": "HB19-R305-04",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=7",
+      "section": "p. 7",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-11",
+      "target": "HB19-R305-13",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-13",
+      "target": "HB19-R305-11",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-11",
+      "target": "HB19-R305-14",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-14",
+      "target": "HB19-R305-11",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=5",
+      "section": "p. 5",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-15",
+      "target": "HB19-R305-16",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "section": "p. 11",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-16",
+      "target": "HB19-R305-15",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "section": "p. 11",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-15",
+      "target": "HB19-R305-17",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "section": "p. 11",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HB19-R305-17",
+      "target": "HB19-R305-15",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf#page=11",
+      "section": "p. 11",
+      "status": "candidate relationship"
+    }
+  ]
+}
