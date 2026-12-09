@@ -1,0 +1,77 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HBACW-R304-01",
+      "title": "Shared quality die for combat and morale",
+      "category": "Combat",
+      "definition": "Training class sets the die size used for both fighting and morale, ranging from D6 for civilians to D12 for veterans.",
+      "section": "p. 4, Character Classes",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "system": "ACW Skirmish Rules (Tyneside Wargames)",
+      "edition": "public PDF; revision not verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBACW-R304-02",
+      "title": "Single superior-class group leader exception",
+      "category": "Force Building",
+      "definition": "Groups preferably share a training class, but one member of superior class may lead a lower-class group.",
+      "section": "p. 4, Organisation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "system": "ACW Skirmish Rules (Tyneside Wargames)",
+      "edition": "public PDF; revision not verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBACW-R304-03",
+      "title": "Contiguous proximity with enemy-contact exception",
+      "category": "Movement",
+      "definition": "Group members must form a connected chain of neighbours within 5 cm, except that enemy contact permits separation.",
+      "section": "p. 4, Organisation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "system": "ACW Skirmish Rules (Tyneside Wargames)",
+      "edition": "public PDF; revision not verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBACW-R304-04",
+      "title": "Purpose-limited detachment from fixed groups",
+      "category": "Command",
+      "definition": "Group membership is fixed after setup except for detachments assigned a particular task.",
+      "section": "p. 4, Organisation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "system": "ACW Skirmish Rules (Tyneside Wargames)",
+      "edition": "public PDF; revision not verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBACW-R304-05",
+      "title": "Wound-slowed straggler cohesion exception",
+      "category": "Movement",
+      "definition": "A group may leave injured members behind; mobile stragglers must attempt to rejoin when able.",
+      "section": "p. 4, Organisation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "system": "ACW Skirmish Rules (Tyneside Wargames)",
+      "edition": "public PDF; revision not verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HBACW-R304-03",
+      "target": "HBACW-R304-05",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "section": "p. 4, Organisation",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "HBACW-R304-05",
+      "target": "HBACW-R304-03",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/ACWSkirmishRules.pdf#page=4",
+      "section": "p. 4, Organisation",
+      "status": "candidate relationship"
+    }
+  ]
+}
