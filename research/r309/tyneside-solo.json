@@ -1,0 +1,148 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "TYN-R309-01",
+      "title": "Reciprocal encounter triggering",
+      "definition": "Detection by either side reveals and resolves a concealed encounter once.",
+      "section": "p. 8",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=8",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-02",
+      "title": "Persistent hazard marker",
+      "definition": "A revealed hazard remains in play and can detect subsequent units.",
+      "section": "p. 8",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=8",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-03",
+      "title": "Context-weighted autonomous behaviour",
+      "definition": "A sum of situational risk modifiers selects the row of a random behaviour table.",
+      "section": "p. 8",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=8",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-04",
+      "title": "Action-dependent morale threshold",
+      "definition": "A team's current action capacity sets its morale test threshold.",
+      "section": "p. 4",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=4",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-05",
+      "title": "Suppression through unsuccessful fire",
+      "definition": "A specified weapon class can suppress a team even when every attack misses.",
+      "section": "p. 6",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=6",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-06",
+      "title": "Crew action pooling",
+      "definition": "Eligible loaders contribute actions to the weapon operator's firing budget.",
+      "section": "p. 5",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=5",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-07",
+      "title": "Collective accuracy fallback",
+      "definition": "A team unable to hit individually may pool attacks into one chance of success.",
+      "section": "p. 6",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=6",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-08",
+      "title": "Suppression saturation",
+      "definition": "A team ignores additional suppression beyond three markers.",
+      "section": "p. 6",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=6",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-09",
+      "title": "Conditional reaction eligibility",
+      "definition": "Reaction fire requires neither movement nor shooting in the previous movement phase.",
+      "section": "p. 5",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=5",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-10",
+      "title": "Fortification behaviour override",
+      "definition": "Defending fortified positions prevents certain automated advances.",
+      "section": "p. 9",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=9",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-11",
+      "title": "Equipment-specific behaviour substitution",
+      "definition": "Specified support weapons replace advance results with stationary fire when possible.",
+      "section": "p. 9",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=9",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-12",
+      "title": "Physical inventory-limited generation",
+      "definition": "Unavailable generated forces are replaced by earlier available table entries.",
+      "section": "p. 10",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=10",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TYN-R309-13",
+      "title": "Displaceable reinforcement portals",
+      "definition": "Approaching units displace reinforcement markers into eligible cover; lack of refuge removes them.",
+      "section": "p. 11",
+      "category": "Skirmish and solo operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf#page=11",
+      "system": "Tyneside WW2 Skirmish",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
