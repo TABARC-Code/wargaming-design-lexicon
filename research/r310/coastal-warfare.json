@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CST-R310-01",
+      "title": "Tow-chain continuity",
+      "definition": "Linked vessel bases must maintain contact during movement; a broken link immobilises the trailing segment.",
+      "section": "p. 11",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=11",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-02",
+      "title": "Stationary tow recovery",
+      "definition": "A replacement towing vessel must spend a movement interval alongside the leading disconnected load.",
+      "section": "p. 11",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=11",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-03",
+      "title": "Improvised towing capacity",
+      "definition": "Eligibility to pull multiple loads depends on vessel class; improvised towing reduces maximum movement.",
+      "section": "p. 11",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=11",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-04",
+      "title": "Bridge-dependent fallback armament",
+      "definition": "An otherwise uncovered firing direction receives a default attack capability only while the bridge retains integrity.",
+      "section": "p. 11",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=11",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-05",
+      "title": "Role-coloured concealed convoy pool",
+      "definition": "Separate hidden pools for escorts and merchants combine genuine vessels with decoys before sampling.",
+      "section": "p. 12",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=12",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-06",
+      "title": "Reserved discovery opportunity",
+      "definition": "Escort observation allocates one opportunity to tracking a known contact and another to discovering new contacts.",
+      "section": "p. 12",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=12",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-07",
+      "title": "Weighted hazard avoidance priority",
+      "definition": "Automated navigation prioritises avoiding hazard markers over other objectives, weighting confirmed hazards more heavily.",
+      "section": "p. 12",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=12",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CST-R310-08",
+      "title": "Expenditure-triggered withdrawal",
+      "definition": "Automated attackers switch to withdrawal after expending their designated attack markers.",
+      "section": "p. 12",
+      "category": "Naval operations",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/CoastalWW2warfarerules.pdf#page=12",
+      "system": "WW2 Coastal warfare",
+      "edition": "2c",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
