@@ -1,0 +1,66 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AWAW-R308-01",
+      "section": "18.5633",
+      "category": "Air operations",
+      "title": "Final-round abort gates mission contribution",
+      "definition": "Only surviving air factors not aborted in the final engagement may contribute defensive support.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "system": "A World At War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R308-02",
+      "section": "18.5634",
+      "category": "Air operations",
+      "title": "Reinforcement after interception force loss",
+      "definition": "Fresh interceptors may enter a renewed engagement even when the original interception force has been destroyed.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "system": "A World At War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R308-03",
+      "section": "18.618",
+      "category": "Air operations",
+      "title": "Unused defensive commitment consumes readiness",
+      "definition": "Air support committed to a ground defence becomes unavailable for the rest of the player turn even if the ground attack never occurs.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "system": "A World At War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R308-04",
+      "section": "18.623",
+      "category": "Air operations",
+      "title": "Unused interception preserves readiness",
+      "definition": "Intercepting aircraft that neither fight escorts nor attack the transport remain available for later missions.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "system": "A World At War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AWAW-R308-03",
+      "target": "AWAW-R308-04",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "section": "18.618, 18.623",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "AWAW-R308-04",
+      "target": "AWAW-R308-03",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf#page=36",
+      "section": "18.618, 18.623",
+      "status": "candidate relationship"
+    }
+  ]
+}
