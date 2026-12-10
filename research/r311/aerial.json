@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "WL-R311-01",
+      "title": "Command-mediated target acquisition",
+      "definition": "A formation member can receive a target assignment without its own successful acquisition roll, subject to communication and visibility conditions.",
+      "section": "p. 30",
+      "category": "Command & control",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=30",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-02",
+      "title": "Contact replacement on attack",
+      "definition": "An attack can replace the defender's tracked target with the attacker, except during an existing turning engagement.",
+      "section": "p. 20",
+      "category": "Detection",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=20",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-03",
+      "title": "Vector-to-contact transition",
+      "definition": "An interception destination marker becomes a tracked enemy marker once contact is established, releasing movement restrictions.",
+      "section": "p. 26",
+      "category": "Movement",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=26",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-04",
+      "title": "Ground-control vector revision",
+      "definition": "Changing an interception destination requires shared radio control and a successful control roll.",
+      "section": "p. 26",
+      "category": "Command & control",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=26",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-05",
+      "title": "Scale-dependent cohesion break",
+      "definition": "Smaller air formations break at a lower accumulated disruption threshold than full squadrons.",
+      "section": "p. 36",
+      "category": "Morale",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=36",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-06",
+      "title": "Repeated straggler conversion",
+      "definition": "A further straggler result converts an existing straggler marker into a loss.",
+      "section": "p. 36",
+      "category": "Damage",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=36",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-07",
+      "title": "Ammunition-mediated cohesion degradation",
+      "definition": "Repeated engagements worsen ammunition state and subsequent cohesion checks without automatically prohibiting further combat.",
+      "section": "p. 37",
+      "category": "Morale",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=37",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WL-R311-08",
+      "title": "Contested engagement continuation",
+      "definition": "When opponents disagree about continuing a turning engagement, a comparative roll incorporates aircraft speed and crew quality.",
+      "section": "p. 37",
+      "category": "Combat",
+      "source_url": "https://www.gmtgames.com/wingleader/wingleaderv1.3FR.pdf#page=37",
+      "system": "Wing Leader",
+      "edition": "1.3 (2015 French rules)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
