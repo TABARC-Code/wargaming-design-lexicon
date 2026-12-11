@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CC-R312-01",
+      "title": "Posture-dependent hand capacity",
+      "definition": "Scenario posture sets the number of cards a player may hold.",
+      "section": "1.1",
+      "category": "Command & control",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R312-02",
+      "title": "Deck-mediated dice resolution",
+      "definition": "Numerical random results come from the top of the Fate deck, not cards held in hand.",
+      "section": "1.9",
+      "category": "Resolution",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R312-03",
+      "title": "Resolution-triggered time advancement",
+      "definition": "A time trigger on a resolution draw advances the scenario clock.",
+      "section": "1.9.1.4",
+      "category": "Time",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R312-04",
+      "title": "Attack-specific equipment failure",
+      "definition": "A jam trigger breaks weapons participating in the attack without cancelling that attack.",
+      "section": "1.9.1.2",
+      "category": "Damage",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R312-05",
+      "title": "Non-cumulative morale cover",
+      "definition": "Only the best applicable cover value increases a unit's morale.",
+      "section": "T78.3",
+      "category": "Terrain",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R312-06",
+      "title": "Repeated break elimination",
+      "definition": "A second break eliminates a piece already in its broken state.",
+      "section": "3.2",
+      "category": "Damage",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
