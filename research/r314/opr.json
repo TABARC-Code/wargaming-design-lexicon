@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "OPR-R314-01",
+      "title": "Opposing movement modifier cancellation",
+      "definition": "Fast and Slow negate one another, restoring ordinary movement.",
+      "section": "Fast; Slow",
+      "category": "Rule interaction",
+      "source_url": "https://wiki.onepagerules.com/index.php/Rules_FAQ",
+      "system": "One Page Rules",
+      "edition": "FAQ; version unspecified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-02",
+      "title": "Charge commitment persistence",
+      "definition": "Movement to a destroyed charge target finishes before removal; the charger then remains idle.",
+      "section": "Charge",
+      "category": "Rule interaction",
+      "source_url": "https://wiki.onepagerules.com/index.php/Rules_FAQ",
+      "system": "One Page Rules",
+      "edition": "FAQ; version unspecified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-03",
+      "title": "Damage-instance recovery",
+      "definition": "Each wound produced by Deadly receives its own Regeneration check.",
+      "section": "Deadly; Regeneration",
+      "category": "Rule interaction",
+      "source_url": "https://wiki.onepagerules.com/index.php/Rules_FAQ",
+      "system": "One Page Rules",
+      "edition": "FAQ; version unspecified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-04",
+      "title": "Majority-gated unit ability",
+      "definition": "Unit-wide abilities now require a majority of models to possess them rather than unanimity.",
+      "section": "General Army Updates",
+      "category": "Rule interaction",
+      "source_url": "https://www.onepagerules.com/news/v3-6-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-05",
+      "title": "Single marker expenditure ceiling",
+      "definition": "Precision/Piercing Tags distribute markers across targets or concentrate them; an attack can consume at most one.",
+      "section": "General Army Updates",
+      "category": "Rule interaction",
+      "source_url": "https://www.onepagerules.com/news/v3-6-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-06",
+      "title": "Forced displacement frequency cap",
+      "definition": "Mind Control-like displacement can affect a unit only once each round.",
+      "section": "General Army Updates",
+      "category": "Rule interaction",
+      "source_url": "https://www.onepagerules.com/news/v3-6-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-07",
+      "title": "Spawn-round objective exclusion",
+      "definition": "Units introduced through Spawn or Split cannot capture objectives during their arrival round.",
+      "section": "General Army Updates",
+      "category": "Rule interaction",
+      "source_url": "https://www.onepagerules.com/news/v3-6-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R314-08",
+      "title": "Fatigue-gated dodge",
+      "definition": "Dodge is unavailable to fatigued units.",
+      "section": "General Army Updates",
+      "category": "Rule interaction",
+      "source_url": "https://www.onepagerules.com/news/v3-6-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
