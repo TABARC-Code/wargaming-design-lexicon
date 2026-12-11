@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "OPR-R315-01",
+      "title": "Forced movement immunity",
+      "definition": "Immobile explicitly prevents both voluntary movement and displacement by other effects.",
+      "section": "Core Rules",
+      "category": "Rule interaction",
+      "source_url": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R315-02",
+      "title": "Monster hunting eligibility threshold",
+      "definition": "Monster Hunter side missions lower the qualifying target Tough threshold from 9 to 6.",
+      "section": "Advanced Rules",
+      "category": "Rule interaction",
+      "source_url": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R315-03",
+      "title": "Zone-assigned initiative chooser",
+      "definition": "In tournament scenario 4 the player in zone A chooses the first player each round.",
+      "section": "Expansions",
+      "category": "Rule interaction",
+      "source_url": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R315-04",
+      "title": "Nearest-target offensive gating",
+      "definition": "Army-wide offensive effects depend on attacking the nearest enemy rather than the earlier distance condition.",
+      "section": "Armies General",
+      "category": "Rule interaction",
+      "source_url": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R315-05",
+      "title": "Stationary defensive gating",
+      "definition": "Army-wide defensive and morale effects depend on the unit not having moved.",
+      "section": "Armies General",
+      "category": "Rule interaction",
+      "source_url": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "system": "One Page Rules",
+      "edition": "3.6.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
