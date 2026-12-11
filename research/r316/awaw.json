@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AWAW-R316-01",
+      "section": "21.5363",
+      "title": "Surviving escort blocks transport attack",
+      "category": "Naval operations",
+      "definition": "A raiding group cannot strike shipping while any opposing warship from its engagement survives, including damaged ships.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf",
+      "system": "A World at War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R316-02",
+      "section": "21.537",
+      "title": "Damage-dependent compulsory return engagement",
+      "category": "Naval operations",
+      "definition": "Undamaged escorts must engage returning raiders again; damaged escorts may withdraw.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf",
+      "system": "A World at War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R316-03",
+      "section": "21.538",
+      "title": "Return-phase raider regrouping checks",
+      "category": "Naval operations",
+      "definition": "Splitting a returning raider formation creates separate detection checks for each resulting group.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf",
+      "system": "A World at War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AWAW-R316-04",
+      "section": "21.551",
+      "title": "Separate carrier mission and combat budgets",
+      "category": "Naval operations",
+      "definition": "Carrier aircraft may participate repeatedly in fleet combat without consuming their single offensive mission allowance for the turn.",
+      "source_url": "https://www.gmtgames.com/living_rules/GlobalWar-2003.pdf",
+      "system": "A World at War",
+      "edition": "2003 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
