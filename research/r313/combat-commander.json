@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CC-R313-01",
+      "title": "Random-location discretionary targeting",
+      "definition": "A random map coordinate limits the player's optional break effect to a unit in that hex or a neighbouring hex.",
+      "section": "1.9.1.3",
+      "category": "Resolution",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R313-02",
+      "title": "Hierarchical terrain classification",
+      "definition": "When terrain types overlap, chart precedence selects the governing type; terrain features can still modify it.",
+      "section": "T78.1",
+      "category": "Terrain",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R313-03",
+      "title": "Nested trigger suppression",
+      "definition": "Resolution draws made during an interrupt cannot generate further die triggers.",
+      "section": "1.9.1",
+      "category": "Resolution",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "CC-R313-04",
+      "title": "Resolution-specific arithmetic",
+      "definition": "Targeting multiplies the two drawn die values instead of adding them as in ordinary resolution.",
+      "section": "1.9; O20.2.3",
+      "category": "Resolution",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf",
+      "system": "Combat Commander",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
