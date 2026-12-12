@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "RUIN-R321-01",
+      "title": "Escalating repeated-action cost",
+      "category": "Resources",
+      "definition": "Within one activation, the nth use of an action costs its base price plus n minus one.",
+      "section": "6, PDF p.5",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd Edition v20261128",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R321-02",
+      "title": "Casualty-compensated command income",
+      "category": "Command",
+      "definition": "Each unit lost during the mission adds one guaranteed order to the squad’s turn income, separate from the leader-dependent dice pool.",
+      "section": "6, PDF p.5",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd Edition v20261128",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R321-03",
+      "title": "Movement-funded reaction mitigation",
+      "category": "Combat",
+      "definition": "A departing unit can trade two inches of its movement allowance for each attack die removed from the opportunity attack.",
+      "section": "7, PDF p.6",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd Edition v20261128",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R321-04",
+      "title": "Random anchor placement with discretionary wildcard",
+      "category": "Scenario",
+      "definition": "A ten-sided roll selects among nine fixed locations or grants choice of a vacant location; occupied results are rerolled.",
+      "section": "4, PDF p.3",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd Edition v20261128",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R321-05",
+      "title": "Purchased die adjustment excludes natural-result effects",
+      "category": "Combat",
+      "definition": "Spending shared orders can change die values cumulatively but cannot create special effects tied to the original roll.",
+      "section": "6, PDF p.5",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd Edition v20261128",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RUIN-R321-02",
+      "target": "RUIN-R321-01",
+      "predicate": "enables",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "section": "6, PDF p.5",
+      "status": "candidate relationship: shared orders can pay escalating action costs"
+    }
+  ]
+}
