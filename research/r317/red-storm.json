@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "RS-R317-01",
+      "section": "19.1–19.2",
+      "title": "Asymmetric interference aggregation",
+      "category": "Information",
+      "definition": "External interference adds across providers; onboard protection is a separate flight-level value independent of formation size.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/RedStorm/RS_Rules_Final_Low-Res.pdf",
+      "system": "Red Storm",
+      "edition": "2019 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RS-R317-02",
+      "section": "19.22",
+      "title": "Protection subtype exception to proximity cancellation",
+      "category": "Information",
+      "definition": "Proximity cancels one subtype of onboard interference protection but leaves the alternative subtype unaffected.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/RedStorm/RS_Rules_Final_Low-Res.pdf",
+      "system": "Red Storm",
+      "edition": "2019 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RS-R317-03",
+      "section": "19.31",
+      "title": "Dual-arc interference weighting",
+      "category": "Information",
+      "definition": "An external interference source within the target-facing sensor sector contributes its full value; otherwise its contribution is halved, provided its own coverage includes the sensor.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/RedStorm/RS_Rules_Final_Low-Res.pdf",
+      "system": "Red Storm",
+      "edition": "2019 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RS-R317-04",
+      "section": "19.34",
+      "title": "Exclusive focused interference multiplier",
+      "category": "Information",
+      "definition": "A sensor can receive only one focused interference marker, which doubles the assigning provider’s adjusted contribution.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/RedStorm/RS_Rules_Final_Low-Res.pdf",
+      "system": "Red Storm",
+      "edition": "2019 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RS-R317-05",
+      "section": "15.54",
+      "title": "Failed acquisition still consumes attack resource",
+      "category": "Action Economy",
+      "definition": "An optical tracking attack consumes ammunition and marks the launcher as used even when acquisition fails.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/RedStorm/RS_Rules_Final_Low-Res.pdf",
+      "system": "Red Storm",
+      "edition": "2019 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
