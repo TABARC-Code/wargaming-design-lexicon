@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HB19-R319-01",
+      "title": "Command resource penalty for personal engagement",
+      "category": "Command",
+      "definition": "A leader loses one command-generation die while reloading, firing or fighting in melee.",
+      "section": "Figure Activation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R319-02",
+      "title": "Signal personnel grant command die",
+      "category": "Command",
+      "definition": "Commanding at least one musician adds one die to the leader’s command pool, regardless of musician count.",
+      "section": "Figure Activation",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R319-03",
+      "title": "Nearest-ten casualty allocation cap",
+      "category": "Combat",
+      "definition": "For target groups exceeding ten members, random casualties are restricted to the ten closest to the firing group.",
+      "section": "Shooting",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HB19-R319-04",
+      "title": "Proximity-based leader casualty membership",
+      "category": "Combat",
+      "definition": "A leader within five centimetres of a group joins the nearest group for casualty allocation; otherwise the leader is a separate target unit.",
+      "section": "Shooting",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf",
+      "system": "Early 19th Century Wars Skirmish Rules",
+      "edition": "Version 3, August 2013",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HB19-R319-02",
+      "target": "HB19-R305-13",
+      "predicate": "enables",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/Early19thCenturyWarsSkirmishRules.pdf",
+      "section": "Figure Activation",
+      "status": "candidate relationship"
+    }
+  ]
+}
