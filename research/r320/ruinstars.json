@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "RUIN-R320-01",
+      "title": "Turn-indexed per-nest reinforcement",
+      "category": "Scenario",
+      "definition": "Each surviving nest generates a number of enemies equal to the current turn, capped at four.",
+      "section": "10, First Mission",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd edition core v20260308; companion document version not independently verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R320-02",
+      "title": "Adjacent defender blocks ranged targeting of generator",
+      "category": "Combat",
+      "definition": "A nest cannot be selected for ranged attacks while an enemy defender stands adjacent to it.",
+      "section": "10, First Mission",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd edition core v20260308; companion document version not independently verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R320-03",
+      "title": "Repeated identical injury causes permanent loss",
+      "category": "Campaign",
+      "definition": "A second occurrence of an already recorded injury kills the unit rather than stacking the penalty.",
+      "section": "Injuries, PDF p.4",
+      "source_url": "https://ruinstars.com/assets/books/PvP%20Missions%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd edition core v20260308; companion document version not independently verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R320-04",
+      "title": "Operation-boundary injury reset",
+      "category": "Campaign",
+      "definition": "Surviving units lose accumulated injuries upon returning to base after an operation.",
+      "section": "Injuries, PDF p.4",
+      "source_url": "https://ruinstars.com/assets/books/PvP%20Missions%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd edition core v20260308; companion document version not independently verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R320-05",
+      "title": "Second same-mode attack action discount",
+      "category": "Combat",
+      "definition": "A qualifying weapon reduces the action cost of its second attack in the same activation by one; melee and ranged versions are separate keywords.",
+      "section": "Weapon Specials, 2MC / 2RC",
+      "source_url": "https://ruinstars.com/assets/books/Quick%20Ref%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "2nd edition core v20260308; companion document version not independently verified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "RUIN-R320-02",
+      "target": "RUIN-R320-01",
+      "predicate": "combines_with",
+      "source_url": "https://ruinstars.com/assets/books/Core%20Rules%20-%20Ruinstars.pdf",
+      "section": "10, First Mission",
+      "status": "candidate relationship"
+    }
+  ]
+}
