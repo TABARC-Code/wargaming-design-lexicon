@@ -110,3 +110,7 @@ The repository is released under the MIT License. Source game and publisher name
 ---
 
 Ok this isa  work in progrress  and should be used as such
+
+## Research snapshot r327
+
+The [r327 fatigue and attrition supplement](research/r327/fatigue-attrition.json) adds four provisional candidates and one candidate relationship. It follows the [r326 naval supplement](research/r326/sea-of-glory.json). These are research records, not new canonical WG terms. The recovered r327 candidate database contains 2,043 candidates and 910 relationships; it is a separate lineage from the v522 canonical staging release. Neither the live SQLite database nor the canonical staging release has been replaced by this supplement.
