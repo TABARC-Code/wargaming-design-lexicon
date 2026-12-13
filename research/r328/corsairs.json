@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CH-R328-01",
+      "section": "29.52",
+      "title": "Weather-limited weekly sortie allocation",
+      "category": "Campaign",
+      "definition": "Weekly weather determines the total aircraft assignment allowance; the opening week instead uses a fixed allowance.",
+      "source_url": "https://www.gmtgames.com/living_rules/corsairs.pdf#page=18",
+      "system": "Corsairs and Hellcats",
+      "edition": "2002 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "CH-R328-02",
+      "section": "29.53",
+      "title": "Type-specific weekly sortie ceiling",
+      "category": "Campaign",
+      "definition": "Each aircraft type has its own weekly deployment limit within the overall allowance.",
+      "source_url": "https://www.gmtgames.com/living_rules/corsairs.pdf#page=18",
+      "system": "Corsairs and Hellcats",
+      "edition": "2002 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "CH-R328-03",
+      "section": "29.53",
+      "title": "Mutually exclusive weekly mission assignments",
+      "category": "Campaign",
+      "definition": "Aircraft assigned to either attack or resupply cannot also serve in the other mission that week.",
+      "source_url": "https://www.gmtgames.com/living_rules/corsairs.pdf#page=18",
+      "system": "Corsairs and Hellcats",
+      "edition": "2002 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "CH-R328-04",
+      "section": "29.54",
+      "title": "Campaign aircraft type depletion",
+      "category": "Campaign",
+      "definition": "Destroyed aircraft consume the persistent stock of their type; exhausting that stock prevents further use.",
+      "source_url": "https://www.gmtgames.com/living_rules/corsairs.pdf#page=18",
+      "system": "Corsairs and Hellcats",
+      "edition": "2002 rules",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CH-R328-01",
+      "target": "CH-R328-02",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/corsairs.pdf#page=18",
+      "section": "29.52–29.53",
+      "status": "candidate relationship"
+    }
+  ]
+}
