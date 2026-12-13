@@ -1,0 +1,85 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "SOG-R326-01",
+      "section": "19.0",
+      "title": "Conditional initial anchoring",
+      "category": "Movement",
+      "definition": "An inactive inshore transport or expedition on the leeward side forces that side to begin anchored; anchoring cannot begin during combat.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "system": "1805: Sea of Glory",
+      "edition": "20 February 2013 living rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "SOG-R326-02",
+      "section": "19.2",
+      "title": "Anchored fleet bonus die",
+      "category": "Combat",
+      "definition": "An anchored fleet gains an additional combat die alongside other applicable bonuses.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "system": "1805: Sea of Glory",
+      "edition": "20 February 2013 living rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "SOG-R326-03",
+      "section": "19.2",
+      "title": "Anchored command enhancement",
+      "category": "Command",
+      "definition": "The admiral commanding an anchored fleet gains one command rating point.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "system": "1805: Sea of Glory",
+      "edition": "20 February 2013 living rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "SOG-R326-04",
+      "section": "19.1–19.2",
+      "title": "Anchor-dependent tactic restriction",
+      "category": "Combat",
+      "definition": "An anchored fleet can only form its battle line or repeat its tactic until the round following successful anchor raising.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "system": "1805: Sea of Glory",
+      "edition": "20 February 2013 living rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "SOG-R326-05",
+      "section": "19.2",
+      "title": "Anchor-raising combat dice override",
+      "category": "Combat",
+      "definition": "During the round in which anchor raising is issued, combat uses exactly two dice regardless of other modifiers.",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "system": "1805: Sea of Glory",
+      "edition": "20 February 2013 living rules",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SOG-R326-01",
+      "target": "SOG-R326-02",
+      "predicate": "enables",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "section": "19.0–19.2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "SOG-R326-01",
+      "target": "SOG-R326-03",
+      "predicate": "enables",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "section": "19.0–19.2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "SOG-R326-02",
+      "target": "SOG-R326-05",
+      "predicate": "contrasts_with",
+      "source_url": "https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1805sog/1805LivingRules2-20-13.pdf#page=20",
+      "section": "19.0–19.2",
+      "status": "candidate relationship"
+    }
+  ]
+}
