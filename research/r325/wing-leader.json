@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "WL19-R325-01",
+      "title": "Residual single-aircraft performance degradation",
+      "category": "Combat",
+      "definition": "A formation reduced to its final aircraft loses one point each from its speed and turning combat ratings.",
+      "section": "13.6",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf#page=34",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "WL19-R325-02",
+      "title": "Launch throughput per surface platform",
+      "category": "Movement",
+      "definition": "Each eligible surface platform can launch at most one flight or squadron per turn; severe damage or immobilisation prevents launches.",
+      "section": "13.7",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf#page=34",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "WL19-R325-03",
+      "title": "Launch-turn carrier defence override",
+      "category": "Combat",
+      "definition": "A carrier uses a zero defence modifier during a turn in which it launches a squadron.",
+      "section": "13.7.1",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf#page=34",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "WL19-R325-04",
+      "title": "Bilateral high-speed hit reduction",
+      "category": "Combat",
+      "definition": "When high speed applies to either primary combatant, both opponents halve their rolled hit totals.",
+      "section": "13.8.1",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf#page=34",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WL19-R325-02",
+      "target": "WL19-R325-03",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf#page=34",
+      "section": "13.7–13.7.1",
+      "status": "candidate relationship"
+    }
+  ]
+}
