@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "NWSFZ-R323-01",
+      "title": "Campaign encounter eligibility based on prior serious damage",
+      "category": "Campaign",
+      "definition": "Resolve encounters in historical sequence; vessels seriously damaged earlier cannot participate later.",
+      "section": "Special Rules / Night Encounters, p.4",
+      "source_url": "https://www.navalwargamessociety.org/scenarios/FORCE_Z.pdf#page=4",
+      "system": "Carnage in the South China Sea (Force Z scenario)",
+      "edition": "NWS public scenario PDF; revision unverified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "NWSFZ-R323-02",
+      "title": "Illumination duration differentiated by delivery method",
+      "category": "Combat",
+      "definition": "Preordered ship-fired illumination lasts one turn, whereas preordered aircraft-dropped illumination persists five turns; both affect an area.",
+      "section": "Special Rules / Night Encounters, p.4",
+      "source_url": "https://www.navalwargamessociety.org/scenarios/FORCE_Z.pdf#page=4",
+      "system": "Carnage in the South China Sea (Force Z scenario)",
+      "edition": "NWS public scenario PDF; revision unverified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "NWSFZ-R323-03",
+      "title": "Searchlight exposure of illuminating unit",
+      "category": "Combat",
+      "definition": "A searchlight reveals its selected target and the vessel operating the light while the light is in use.",
+      "section": "Special Rules / Night Encounters, p.4",
+      "source_url": "https://www.navalwargamessociety.org/scenarios/FORCE_Z.pdf#page=4",
+      "system": "Carnage in the South China Sea (Force Z scenario)",
+      "edition": "NWS public scenario PDF; revision unverified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "NWSFZ-R323-04",
+      "title": "Previous-turn firing reveals target beyond visibility limit",
+      "category": "Combat",
+      "definition": "A vessel that fired in the preceding turn becomes eligible for enemy fire even beyond the normal night visibility distance.",
+      "section": "Special Rules / Night Encounters, p.4",
+      "source_url": "https://www.navalwargamessociety.org/scenarios/FORCE_Z.pdf#page=4",
+      "system": "Carnage in the South China Sea (Force Z scenario)",
+      "edition": "NWS public scenario PDF; revision unverified",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "NWSFZ-R323-02",
+      "target": "NWSFZ-R323-03",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.navalwargamessociety.org/scenarios/FORCE_Z.pdf#page=4",
+      "section": "Night Encounters, p.4",
+      "status": "candidate relationship: timed area illumination versus targeted illumination that also exposes its operator"
+    }
+  ]
+}
