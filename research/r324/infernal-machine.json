@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "IM-R324-01",
+      "title": "Contact-triggered tactical board transition",
+      "category": "Combat",
+      "definition": "Acquiring a target during mission-board movement initiates a separate tactical sequence on another board.",
+      "section": "p. 3, Mission Scenarios (4–9) and preceding leak notes",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/InfernalMachine/Infernal_Machine_Scenarios.pdf#page=3",
+      "system": "Infernal Machine: Dawn of Submarine Warfare",
+      "edition": "2026 scenario booklet",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "IM-R324-02",
+      "title": "Tactical exit restores mission resolution",
+      "category": "Movement",
+      "definition": "Leaving the tactical board resumes mission-board navigation, with recovery at any friendly launch location permitted.",
+      "section": "p. 3, Mission Scenarios (4–9) and preceding leak notes",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/InfernalMachine/Infernal_Machine_Scenarios.pdf#page=3",
+      "system": "Infernal Machine: Dawn of Submarine Warfare",
+      "edition": "2026 scenario booklet",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "IM-R324-03",
+      "title": "Scenario leak presence versus campaign leak count",
+      "category": "Damage",
+      "definition": "Early scenarios need only record whether leakage occurred for outcome narration; campaign play tracks the accumulated number of leaks.",
+      "section": "p. 3, Mission Scenarios (4–9) and preceding leak notes",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/InfernalMachine/Infernal_Machine_Scenarios.pdf#page=3",
+      "system": "Infernal Machine: Dawn of Submarine Warfare",
+      "edition": "2026 scenario booklet",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "IM-R324-01",
+      "target": "IM-R324-02",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/InfernalMachine/Infernal_Machine_Scenarios.pdf#page=3",
+      "section": "p. 3, Mission Scenarios (4–9)",
+      "status": "candidate relationship"
+    }
+  ]
+}
