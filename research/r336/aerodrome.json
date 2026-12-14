@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AERO11-R336-01",
+      "section": "Maneuvers",
+      "title": "Cross-turn stall adjacency restriction",
+      "category": "Movement",
+      "definition": "Stall-class manoeuvres cannot occupy consecutive programming increments, even across turn boundaries.",
+      "source_url": "https://www.aerodrome-ww1aircombat.com/id5.html",
+      "system": "Aerodrome",
+      "edition": "1.1 FAQ (2015-05-03)",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AERO11-R336-02",
+      "section": "Tailing",
+      "title": "Pursuer-only partial programming disclosure",
+      "category": "Information",
+      "definition": "A tailed aircraft discloses its first programmed increment’s broad horizontal direction and vertical change to its pursuer alone, withholding the precise manoeuvre.",
+      "source_url": "https://www.aerodrome-ww1aircombat.com/id5.html",
+      "system": "Aerodrome",
+      "edition": "1.1 FAQ (2015-05-03)",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AERO11-R336-03",
+      "section": "Tailing",
+      "title": "Non-directional manoeuvre disclosure exception",
+      "category": "Information",
+      "definition": "A programmed slip or stationary stall reveals vertical intent but does not disclose a horizontal direction to the pursuer.",
+      "source_url": "https://www.aerodrome-ww1aircombat.com/id5.html",
+      "system": "Aerodrome",
+      "edition": "1.1 FAQ (2015-05-03)",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
