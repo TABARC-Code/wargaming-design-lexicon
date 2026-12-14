@@ -1,0 +1,91 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "BF1900-R335-01",
+      "section": "3.2",
+      "title": "Damage-induced gradual deceleration",
+      "category": "Movement",
+      "definition": "Propulsion loss lowers available speed, but actual speed declines by at most one propulsion band per turn until it reaches the reduced limit.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-02",
+      "section": "4.2",
+      "title": "Non-damaging extended ranging shot",
+      "category": "Combat",
+      "definition": "A ship may exchange all normal fire for a range-finding shot extending one bracket beyond normal maximum range, without spending ammunition or causing damage.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-03",
+      "section": "4.3",
+      "title": "Range-dependent target depth extension",
+      "category": "Combat",
+      "definition": "At close range, the eligible depth of a target extends beyond its leading edge by half a range bracket in the first bracket or a quarter in the second.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-04",
+      "section": "5.0",
+      "title": "Irrevocable launch expenditure",
+      "category": "Resources",
+      "definition": "Declared torpedo launches cannot be withdrawn and consume recorded ammunition before hit resolution.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-05",
+      "section": "5.2",
+      "title": "Sequential interception along attack line",
+      "category": "Combat",
+      "definition": "Each intersected vessel is tested in spatial order until a hit terminates the torpedo or its range expires.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-06",
+      "section": "6.0",
+      "title": "Compartment-local flooding propagation",
+      "category": "Damage",
+      "definition": "Severe or heavy flooding can generate another flood hit in the same or an adjacent compartment, including previously dry compartments.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF1900-R335-07",
+      "section": "6.0",
+      "title": "Sinking countdown with conditional residual fire",
+      "category": "Damage",
+      "definition": "A doomed vessel remains an obstacle until its sinking countdown ends; it cannot move or repair, and each firing phase risks permanent crew abandonment.",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "system": "Battlefleet 1900",
+      "edition": "3.04",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BF1900-R335-04",
+      "target": "QF103-R198-04",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.wtj.com/games/battlefleet_1900/docu_rules.htm",
+      "section": "5.0; Quickfire 1.03 §3.2",
+      "status": "candidate relationship"
+    }
+  ]
+}
