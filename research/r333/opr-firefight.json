@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "source_url": "https://wiki.onepagerules.com/index.php/DAO_Union_Firefight_Quickplay_Armies",
+      "system": "Grimdark Future: Firefight – DAO Union",
+      "edition": "v2.50",
+      "status": "community wiki supported; canonical comparison pending; unmerged",
+      "candidate_key": "OPR-R333-01",
+      "section": "Spotters: Spotting Laser",
+      "title": "Weapon attack exchanged for target marker attempt",
+      "category": "Combat",
+      "definition": "A model forgoes firing one weapon to attempt a marker placement against a visible target; allied attacks may expend accumulated markers for a proportional hit bonus."
+    },
+    {
+      "source_url": "https://wiki.onepagerules.com/index.php/DAO_Union_Firefight_Quickplay_Armies",
+      "system": "Grimdark Future: Firefight – DAO Union",
+      "edition": "v2.50",
+      "status": "community wiki supported; canonical comparison pending; unmerged",
+      "candidate_key": "OPR-R333-02",
+      "section": "Spotters: Volley Fire",
+      "title": "Proximity-based bonus-hit trait distribution",
+      "category": "Combat",
+      "definition": "The bearer and friendly units within the specified radius gain Relentless, without a stated duplicate-trait enhancement in this reference."
+    },
+    {
+      "source_url": "https://wiki.onepagerules.com/index.php/DAO_Union_Firefight_Quickplay_Armies",
+      "system": "Grimdark Future: Firefight – DAO Union",
+      "edition": "v2.50",
+      "status": "community wiki supported; canonical comparison pending; unmerged",
+      "candidate_key": "OPR-R333-03",
+      "section": "Spotters: Inhibitor Drone",
+      "title": "Protected-target charge movement reduction aura",
+      "category": "Movement",
+      "definition": "Enemy charge movement is reduced by three inches when charging the bearer or friendly units within twelve inches of it."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OPR-R333-01",
+      "target": "OPR-R332-01",
+      "predicate": "contrasts_with",
+      "source_url": "https://wiki.onepagerules.com/index.php/DAO_Union_Firefight_Quickplay_Armies",
+      "section": "Spotting Laser; compare v3.4.1 pre-attack test",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "OPR-R333-02",
+      "target": "OPR-R332-02",
+      "predicate": "contrasts_with",
+      "source_url": "https://wiki.onepagerules.com/index.php/DAO_Union_Firefight_Quickplay_Armies",
+      "section": "Volley Fire; compare v3.4.1 unit grant and duplicate enhancement",
+      "status": "candidate relationship"
+    }
+  ]
+}
