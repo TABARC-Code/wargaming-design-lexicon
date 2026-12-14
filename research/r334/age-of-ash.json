@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AOA-R334-01",
+      "section": "11.2–4",
+      "title": "Attrition-weighted survivor currency",
+      "category": "Resources",
+      "definition": "A surviving multi-fighter formation reduced to half strength or less earns one pooled mark, or two if only one fighter remains; a wiped formation earns nothing.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AOA-R334-02",
+      "section": "11.3–4",
+      "title": "Wounded heavy survivor currency",
+      "category": "Resources",
+      "definition": "A surviving single-model Heavy earns one pooled mark at half starting wounds or below; other single-model formations are excluded.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AOA-R334-03",
+      "section": "11.5–7",
+      "title": "Campaign currency buys predeclared fixed die",
+      "category": "Dice",
+      "definition": "Two marks purchase a consumable fixed six, declared before an eligible hit, wound or save roll; holding and battle use are each capped at two.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AOA-R334-04",
+      "section": "11",
+      "title": "Free between-mission roster restoration",
+      "category": "Campaign",
+      "definition": "Paid roster members and wounds reset between missions without replacement costs or permanent injuries.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AOA-R334-05",
+      "section": "12",
+      "title": "Previous loser places defensive terrain",
+      "category": "Campaign",
+      "definition": "The previous mission loser places one prepared defensive terrain piece in the following mission.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AOA-R334-06",
+      "section": "12",
+      "title": "Weighted finale campaign victory",
+      "category": "Campaign",
+      "definition": "The first four missions each contribute one win; the fifth contributes two, with a drawn finale contributing none.",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "system": "Age of Ash",
+      "edition": "V2.9 field manual",
+      "status": "official source supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AOA-R334-01",
+      "target": "AOA-R334-03",
+      "predicate": "enables",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "section": "11.2–6",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "AOA-R334-02",
+      "target": "AOA-R334-03",
+      "predicate": "enables",
+      "source_url": "https://www.ageofash.com/rules-v2.html",
+      "section": "11.2–6",
+      "status": "candidate relationship"
+    }
+  ]
+}
