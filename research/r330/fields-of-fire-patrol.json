@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "FOF-R330-01",
+      "section": "2.6.1",
+      "title": "Patrol support with movement restriction",
+      "definition": "Non-patrolling company units in defensive positions can provide fire support but cannot voluntarily move during the patrol.",
+      "category": "Movement",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/FoF_Deluxe/Fields_of_Fire_3rd_Edition_Series_Rules_03062024.pdf#page=12",
+      "system": "Fields of Fire",
+      "edition": "2024 third edition",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "FOF-R330-02",
+      "section": "2.6.1",
+      "title": "Stationary support headquarters retain command generation",
+      "definition": "Headquarters outside the designated patrol still generate commands to support it despite movement restrictions.",
+      "category": "Command",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/FoF_Deluxe/Fields_of_Fire_3rd_Edition_Series_Rules_03062024.pdf#page=12",
+      "system": "Fields of Fire",
+      "edition": "2024 third edition",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "FOF-R330-02",
+      "target": "FOF-R330-01",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/FoF_Deluxe/Fields_of_Fire_3rd_Edition_Series_Rules_03062024.pdf#page=12",
+      "section": "2.6.1",
+      "status": "candidate relationship"
+    }
+  ]
+}
