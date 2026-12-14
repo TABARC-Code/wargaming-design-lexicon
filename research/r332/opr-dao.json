@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "source_url": "https://wiki.onepagerules.com/index.php?title=DAO_Union_Quickplay_Armies&oldid=4289",
+      "system": "Grimdark Future – DAO Union",
+      "edition": "v3.4.1",
+      "status": "community wiki supported; canonical comparison pending; unmerged",
+      "candidate_key": "OPR-R332-01",
+      "section": "Army Special Rules: Spotting Laser",
+      "title": "Accumulated target markers spent for shooting accuracy",
+      "category": "Combat",
+      "definition": "A successful pre-attack spotting test adds a target marker; allied shooters can spend several accumulated markers for a proportional accuracy bonus."
+    },
+    {
+      "source_url": "https://wiki.onepagerules.com/index.php?title=DAO_Union_Quickplay_Armies&oldid=4289",
+      "system": "Grimdark Future – DAO Union",
+      "edition": "v3.4.1",
+      "status": "community wiki supported; canonical comparison pending; unmerged",
+      "candidate_key": "OPR-R332-02",
+      "section": "Army Special Rules: Volley Fire",
+      "title": "Duplicate trait improves bonus-hit threshold",
+      "category": "Combat",
+      "definition": "A leader grants Relentless to its group; existing possession of the trait instead broadens the die results that generate additional hits."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "OPR-R332-01",
+      "target": "OPR-R117-06",
+      "predicate": "contrasts_with",
+      "source_url": "https://wiki.onepagerules.com/index.php?title=DAO_Union_Quickplay_Armies&oldid=4289",
+      "section": "Spotting Laser; comparison with OPR v3.6 General Army Updates",
+      "status": "candidate relationship"
+    }
+  ]
+}
