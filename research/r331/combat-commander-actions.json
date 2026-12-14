@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CC-R331-01",
+      "section": "A24.3",
+      "title": "Non-order actions bypass activation consumption",
+      "category": "Command",
+      "definition": "Most action cards can affect units without activating them, including units already activated; opportunity fire is the exception.",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf#page=15",
+      "system": "Combat Commander",
+      "edition": "Rulebook v1.1",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "CC-R331-02",
+      "section": "A25",
+      "title": "Defender-first commitment of melee ambushes",
+      "category": "Combat",
+      "definition": "The inactive side commits all its ambush cards before the active side commits any; both sides resolve these effects before calculating melee strength.",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf#page=15",
+      "system": "Combat Commander",
+      "edition": "Rulebook v1.1",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CC-R331-02",
+      "target": "CC-R331-01",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/living_rules/CC_Rulebook_v1.1.pdf#page=15",
+      "section": "A24.3; A25",
+      "status": "candidate relationship"
+    }
+  ]
+}
