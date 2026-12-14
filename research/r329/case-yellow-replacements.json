@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "CY-R329-01",
+      "section": "12.10e",
+      "title": "Replacement delivery depends on survival state",
+      "category": "Campaign",
+      "definition": "A surviving reduced formation recovers immediately; an eliminated formation returns at reduced strength through the following turn's reinforcement schedule.",
+      "source_url": "https://www.gmtgames.com/caseyellow/CY-LivingRules.pdf#page=20",
+      "system": "Case Yellow, 1940",
+      "edition": "2011 living rules",
+      "status": "source-supported; provisional; unmerged"
+    },
+    {
+      "candidate_key": "CY-R329-02",
+      "section": "12.10f–g",
+      "title": "Supply-gated replacement despite hostile control",
+      "category": "Campaign",
+      "definition": "Enemy zones of control do not independently prohibit replacements, but the recipient must trace supply when replenished.",
+      "source_url": "https://www.gmtgames.com/caseyellow/CY-LivingRules.pdf#page=20",
+      "system": "Case Yellow, 1940",
+      "edition": "2011 living rules",
+      "status": "source-supported; provisional; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "CY-R329-02",
+      "target": "CY-R329-01",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/caseyellow/CY-LivingRules.pdf#page=20",
+      "section": "12.10e–g",
+      "status": "candidate relationship"
+    }
+  ]
+}
