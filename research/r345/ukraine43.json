@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "UK43-R345-01",
+      "title": "Depot-distance fuel check independent of interdiction",
+      "category": "Logistics",
+      "definition": "Supplied non-headquarters mechanised formations beyond seven hexes of an actual supply origin undergo a fuel shortage roll; enemy occupation does not obstruct this distance test.",
+      "section": "14.7 A–B",
+      "source_url": "https://www.gmtgames.com/living_rules/UK43_12_1_05.pdf",
+      "system": "Ukraine ’43",
+      "edition": "2nd Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R345-02",
+      "title": "Out-of-supply air rebasing exception",
+      "category": "Movement",
+      "definition": "An unsupplied air formation may relocate to an eligible base during movement, consuming its mission allowance; other missions are barred.",
+      "section": "15.3 A",
+      "source_url": "https://www.gmtgames.com/living_rules/UK43_12_1_05.pdf",
+      "system": "Ukraine ’43",
+      "edition": "2nd Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R345-03",
+      "title": "Out-of-range air return disruption",
+      "category": "Status",
+      "definition": "Returning defensive air support without an eligible base in range may relocate to a distant base but becomes disrupted and cannot fly another mission that turn.",
+      "section": "15.3 B",
+      "source_url": "https://www.gmtgames.com/living_rules/UK43_12_1_05.pdf",
+      "system": "Ukraine ’43",
+      "edition": "2nd Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
