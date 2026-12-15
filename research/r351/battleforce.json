@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "BF-R351-01",
+      "title": "Remaining heat track caps voluntary overheat",
+      "category": "Resources",
+      "definition": "Voluntary bonus damage cannot consume more heat capacity than remains before shutdown, even when the printed overheat rating is higher.",
+      "section": "p. 9",
+      "source_url": "https://battletech.com/wp-content/uploads/2011/10/BattleForce_QSR.pdf",
+      "system": "BattleForce",
+      "edition": "Quick-Start Rules (2009)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BF-R351-02",
+      "title": "Current movement halving with nearest rounding",
+      "category": "Movement",
+      "definition": "A movement critical removes half the remaining movement allowance, rounded normally, with at least one point lost; zero prevents movement.",
+      "section": "p. 9",
+      "source_url": "https://battletech.com/wp-content/uploads/2011/10/BattleForce_QSR.pdf",
+      "system": "BattleForce",
+      "edition": "Quick-Start Rules (2009)",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BF-R351-02",
+      "target": "AS3-R206-04",
+      "predicate": "contrasts_with",
+      "source_url": "https://battletech.com/wp-content/uploads/2011/10/BattleForce_QSR.pdf",
+      "section": "p. 9",
+      "status": "candidate relationship"
+    }
+  ]
+}
