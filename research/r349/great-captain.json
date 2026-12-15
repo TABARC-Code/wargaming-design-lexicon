@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "GC22-R349-01",
+      "title": "Opponent-conditioned rough-terrain disorder",
+      "category": "Combat",
+      "definition": "In movement-restricting terrain, infantry disorder depends on both troop classes: warriors are penalised against auxiliaries but not heavy infantry or pikes; heavy infantry are penalised against auxiliaries and warriors; pikes against all three.",
+      "section": "9.2, p.5",
+      "source_url": "https://foggofwarminiatures.com/wp-content/themes/fogg-of-war/assets/downloads/great-captain-rules.pdf",
+      "system": "Great Captain",
+      "edition": "Revised 2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "GC22-R349-02",
+      "title": "Combined-threat compulsory evasion",
+      "category": "Movement",
+      "definition": "In open terrain auxiliary skirmishers may receive mounted attacks but must try to evade simultaneous attacks by mounted troops and heavier infantry.",
+      "section": "9.1, pp.4–5",
+      "source_url": "https://foggofwarminiatures.com/wp-content/themes/fogg-of-war/assets/downloads/great-captain-rules.pdf",
+      "system": "Great Captain",
+      "edition": "Revised 2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "GC22-R349-03",
+      "title": "Opponent familiarity exception to mount disorder",
+      "category": "Combat",
+      "definition": "Mounted troops normally suffer disorder against elephants or camels according to mount type, but specified regional cavalry are exempt against the relevant animal.",
+      "section": "9.4, p.5",
+      "source_url": "https://foggofwarminiatures.com/wp-content/themes/fogg-of-war/assets/downloads/great-captain-rules.pdf",
+      "system": "Great Captain",
+      "edition": "Revised 2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
