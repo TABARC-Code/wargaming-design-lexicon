@@ -1,0 +1,55 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "GC03-R342-01",
+      "title": "Advantage-count surcharge in disadvantages",
+      "category": "Force Construction",
+      "definition": "Choosing any beneficial customisations requires matching their number in drawbacks and adding one further drawback.",
+      "section": "2",
+      "source_url": "https://navalwargamessociety.org/fleet-data/vas-general-chase-rules/",
+      "system": "General Chase!",
+      "edition": "Draft v0.3",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "GC03-R342-02",
+      "title": "Player-selected benefits with random drawback recipients",
+      "category": "Force Construction",
+      "definition": "Players allocate improvements to chosen vessels but determine recipients of drawbacks randomly.",
+      "section": "2",
+      "source_url": "https://navalwargamessociety.org/fleet-data/vas-general-chase-rules/",
+      "system": "General Chase!",
+      "edition": "Draft v0.3",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "GC03-R342-03",
+      "title": "Class-scoped random drawback allocation",
+      "category": "Force Construction",
+      "definition": "Each matched drawback is randomly allocated within the improved vessel’s rating class; the extra drawback can fall within any improved class.",
+      "section": "2",
+      "source_url": "https://navalwargamessociety.org/fleet-data/vas-general-chase-rules/",
+      "system": "General Chase!",
+      "edition": "Draft v0.3",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "GC03-R342-01",
+      "target": "GC03-R342-02",
+      "predicate": "combines_with",
+      "source_url": "https://navalwargamessociety.org/fleet-data/vas-general-chase-rules/",
+      "section": "2",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "GC03-R342-02",
+      "target": "GC03-R342-03",
+      "predicate": "combines_with",
+      "source_url": "https://navalwargamessociety.org/fleet-data/vas-general-chase-rules/",
+      "section": "2",
+      "status": "candidate relationship"
+    }
+  ]
+}
