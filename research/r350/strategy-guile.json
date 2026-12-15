@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "SG3-R350-01",
+      "title": "Campaign attrition converts to player-selected battle omissions",
+      "category": "Campaign",
+      "definition": "Each accumulated brigade attrition point requires its commander to exclude one chosen unit from the next battle involving that brigade.",
+      "section": "8.1",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf",
+      "system": "Strategy & Guile",
+      "edition": "v3.0",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "SG3-R350-02",
+      "title": "Contingent recovery order targets one subordinate brigade",
+      "category": "Campaign",
+      "definition": "A recuperation order issued to a contingent identifies one constituent brigade whose attrition decreases by one during execution.",
+      "section": "8.2",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf",
+      "system": "Strategy & Guile",
+      "edition": "v3.0",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "SG3-R350-03",
+      "title": "Post-movement side-specific visibility maps",
+      "category": "Information",
+      "definition": "An optional umpire system produces separate maps after movement; enemy contingents appear only within two map locations of friendly contingents, with optional individual-player maps.",
+      "section": "7.5",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf",
+      "system": "Strategy & Guile",
+      "edition": "v3.0",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SG3-R350-02",
+      "target": "SG3-R350-01",
+      "predicate": "combines_with",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf",
+      "section": "8.1–8.2",
+      "status": "candidate relationship"
+    }
+  ]
+}
