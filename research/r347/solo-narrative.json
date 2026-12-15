@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "SNR-R347-01",
+      "title": "Threat-ranked enemy activation",
+      "category": "Activation",
+      "definition": "Enemy figures activate from greatest to least threat, using a threat measure supplied by the host rules.",
+      "section": "Enemy actions",
+      "source_url": "https://shichitenhakki.files.wordpress.com/2020/05/solo-narative-rpg-wargame-rules-1.pdf",
+      "system": "Solo Narrative RPG Wargame Rules",
+      "edition": "undated public PDF",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "SNR-R347-02",
+      "title": "Hero-linked movement debits later companion action",
+      "category": "Activation",
+      "definition": "Nearby companions may move during the hero activation; each participating companion loses one of its two later actions.",
+      "section": "Hero and companion actions",
+      "source_url": "https://shichitenhakki.files.wordpress.com/2020/05/solo-narative-rpg-wargame-rules-1.pdf",
+      "system": "Solo Narrative RPG Wargame Rules",
+      "edition": "undated public PDF",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "SNR-R347-03",
+      "title": "Deferred hero activation with action loss",
+      "category": "Activation",
+      "definition": "The hero may wait until enemy actions finish, but then receives only one action instead of two.",
+      "section": "Hero actions",
+      "source_url": "https://shichitenhakki.files.wordpress.com/2020/05/solo-narative-rpg-wargame-rules-1.pdf",
+      "system": "Solo Narrative RPG Wargame Rules",
+      "edition": "undated public PDF",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "SNR-R347-01",
+      "target": "SNR-R347-03",
+      "predicate": "combines_with",
+      "source_url": "https://shichitenhakki.files.wordpress.com/2020/05/solo-narative-rpg-wargame-rules-1.pdf",
+      "section": "Turn sequence; hero and enemy actions",
+      "status": "candidate relationship"
+    }
+  ]
+}
