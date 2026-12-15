@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "30MM-R343-01",
+      "title": "Fractional model containment for shared hexes",
+      "category": "Movement",
+      "definition": "Friendly models may share a hex if each fits at least four fifths of its physical footprint inside it without intersecting another model.",
+      "section": "Hex Occupancy",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R343-02",
+      "title": "Free intra-hex repositioning with fixed facing",
+      "category": "Movement",
+      "definition": "A model can adjust its physical location inside its occupied hex without spending an action, subject to containment and its established heading.",
+      "section": "Hex Occupancy",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R343-03",
+      "title": "Thruster sprint forfeits combat",
+      "category": "Movement",
+      "definition": "A straight-line boosted movement option ends activation without combat unless an exception applies.",
+      "section": "Thruster Movement; Thruster Jump",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R343-04",
+      "title": "Reverse movement elevation lock",
+      "category": "Movement",
+      "definition": "Backward movement cannot change elevation, unlike ordinary forward travel.",
+      "section": "Elevation Changes",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "30MM-R343-01",
+      "target": "30MM-R343-02",
+      "predicate": "combines_with",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "section": "Hex Occupancy",
+      "status": "candidate relationship"
+    }
+  ]
+}
