@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HBWW2-R339-01",
+      "title": "Observation-weighted reinforcement generation",
+      "category": "Solo",
+      "definition": "Each additional visible deployment marker increases the reinforcement roll.",
+      "section": "10",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf",
+      "system": "WW2 Skirmish rules",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBWW2-R339-02",
+      "title": "Collection-limited reinforcement substitution",
+      "category": "Solo",
+      "definition": "Unavailable models cause the generator to step down its ordered results until a representable force is found.",
+      "section": "10",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf",
+      "system": "WW2 Skirmish rules",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "HBWW2-R339-03",
+      "title": "Pressure-driven deployment relocation",
+      "category": "Solo",
+      "definition": "Threatened deployment markers relocate to nearby suitable concealment; without a valid destination they disappear.",
+      "section": "10–11",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf",
+      "system": "WW2 Skirmish rules",
+      "edition": "4.3 February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "HBWW2-R339-01",
+      "target": "HBWW2-R339-03",
+      "predicate": "combines_with",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf",
+      "section": "10–11",
+      "status": "candidate relationship"
+    }
+  ]
+}
