@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "BKR-R346-01",
+      "title": "Command failure overrides overlapping operational command",
+      "category": "Command",
+      "definition": "A motorised Soviet formation cannot react if within range of a non-operational headquarters, even when another headquarters has an available command point.",
+      "section": "14.11c",
+      "source_url": "https://www.gmtgames.com/bkiev/KtRrules-3.pdf",
+      "system": "Barbarossa: Kiev to Rostov",
+      "edition": "2008 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BKR-R346-02",
+      "title": "Reaction destination independent of triggering engagement",
+      "category": "Movement",
+      "definition": "An eligible reacting formation can move away from the engagement that enabled its reaction, including towards no engagement at all.",
+      "section": "14.12",
+      "source_url": "https://www.gmtgames.com/bkiev/KtRrules-3.pdf",
+      "system": "Barbarossa: Kiev to Rostov",
+      "edition": "2008 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BKR-R346-03",
+      "title": "Reaction zone projection restricted to declared defender hex",
+      "category": "Movement",
+      "definition": "A reacting formation that projects a control zone may enter an enemy-adjacent friendly hex only if that hex is already designated as a defender in a declared attack.",
+      "section": "14.13",
+      "source_url": "https://www.gmtgames.com/bkiev/KtRrules-3.pdf",
+      "system": "Barbarossa: Kiev to Rostov",
+      "edition": "2008 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "BKR-R346-04",
+      "title": "Moving stack speed recalculated after detachment",
+      "category": "Movement",
+      "definition": "A moving stack may shed formations and continue using the remaining allowance of its new slowest member; it cannot acquire additional formations while moving.",
+      "section": "10.53",
+      "source_url": "https://www.gmtgames.com/bkiev/KtRrules-3.pdf",
+      "system": "Barbarossa: Kiev to Rostov",
+      "edition": "2008 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "BKR-R346-02",
+      "target": "BKR-R346-03",
+      "predicate": "combines_with",
+      "source_url": "https://www.gmtgames.com/bkiev/KtRrules-3.pdf",
+      "section": "14.12–14.13",
+      "status": "candidate relationship"
+    }
+  ]
+}
