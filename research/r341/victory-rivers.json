@@ -1,0 +1,58 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "VOR11-R341-01",
+      "title": "Delayed turn forfeits second turn",
+      "category": "Movement",
+      "definition": "A vessel may postpone its midpoint heading change, but doing so removes its end-of-move heading change.",
+      "section": "3",
+      "source_url": "https://navalwargamessociety.org/fleet-data/voice-of-the-rulers/",
+      "system": "Victory on the Rivers",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VOR11-R341-02",
+      "title": "Stationary interval for propulsion reversal",
+      "category": "Movement",
+      "definition": "Changing between forward and reverse travel requires stopping and spending a full turn motionless before proceeding in the other direction.",
+      "section": "3",
+      "source_url": "https://navalwargamessociety.org/fleet-data/voice-of-the-rulers/",
+      "system": "Victory on the Rivers",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VOR11-R341-03",
+      "title": "Reverse travel terminal turning restriction",
+      "category": "Movement",
+      "definition": "A reversing vessel retains its turning allowance but may change heading only after completing its travel.",
+      "section": "3",
+      "source_url": "https://navalwargamessociety.org/fleet-data/voice-of-the-rulers/",
+      "system": "Victory on the Rivers",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "VOR11-R341-04",
+      "title": "Facing-dependent exposed propulsion failure",
+      "category": "Damage",
+      "definition": "Damage from the facing containing an exposed paddle wheel triggers a die test against damage inflicted; failure immobilises the vessel.",
+      "section": "2",
+      "source_url": "https://navalwargamessociety.org/fleet-data/voice-of-the-rulers/",
+      "system": "Victory on the Rivers",
+      "edition": "1.1",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "VOR11-R341-02",
+      "target": "VOR11-R341-03",
+      "predicate": "combines_with",
+      "source_url": "https://navalwargamessociety.org/fleet-data/voice-of-the-rulers/",
+      "section": "3",
+      "status": "candidate relationship"
+    }
+  ]
+}
