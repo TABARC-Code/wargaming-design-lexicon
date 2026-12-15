@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "30MM-R344-01",
+      "title": "Durability-gated movement mechanism",
+      "category": "Movement",
+      "definition": "Aquatic or aerial mobility is lost when thruster durability falls below the classification threshold.",
+      "section": "Aquatic Movement; Aerial Movement",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R344-02",
+      "title": "Compulsory aerial movement expenditure",
+      "category": "Movement",
+      "definition": "Air-only vehicles must spend their entire movement budget during activation or acquire Grounded status.",
+      "section": "Aerial Vehicles",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R344-03",
+      "title": "Interleaved overhead strafing",
+      "category": "Combat",
+      "definition": "Aircraft may interrupt travel to attack enemies one elevation below their path, then resume movement, subject to available action points.",
+      "section": "Aerial Vehicles",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R344-04",
+      "title": "Ice-induced action storage degradation",
+      "category": "Resources",
+      "definition": "Each ice token subtracts one standard movement point and four points of action storage capacity.",
+      "section": "Status Effects: Ice Buildup",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R344-05",
+      "title": "Threshold-triggered buildup reset",
+      "category": "Status",
+      "definition": "Three ice or sand tokens, or six static tokens, trigger immediate turn termination and removal of all buildup effects.",
+      "section": "Status Effects: System Error",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "30MM-R344-06",
+      "title": "Lowest-first compulsory reroll selection",
+      "category": "Resolution",
+      "definition": "When granted multiple rerolls, select dice in ascending result order; replacements stand even if worse.",
+      "section": "Rolls and Rerolls",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "system": "30 Minute Missions: Wargame",
+      "edition": "Public wiki snapshot 2026-12-15",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "30MM-R344-02",
+      "target": "30MM-R344-03",
+      "predicate": "combines_with",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "section": "Aerial Vehicles",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "30MM-R344-04",
+      "target": "30MM-R344-05",
+      "predicate": "combines_with",
+      "source_url": "https://30mmwargame.com/index.php/Core_Rules",
+      "section": "Status Effects: Ice Buildup; System Error",
+      "status": "candidate relationship"
+    }
+  ]
+}
