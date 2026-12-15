@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "RUIN-R348-01",
+      "title": "Winner priority in complementary reward allocation",
+      "category": "Campaign",
+      "definition": "The victor selects one of two mission-specific temporary benefits; the defeated squad receives the remaining benefit.",
+      "section": "Campaigns, PDF p.3",
+      "source_url": "https://ruinstars.com/assets/books/PvP%20Missions%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "PvP Missions; document version unconfirmed",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R348-02",
+      "title": "Operation-scoped roster and equipment lock",
+      "category": "Campaign",
+      "definition": "A squad cannot alter personnel or equipment during a three-mission operation; changes become available at the intervening base visit.",
+      "section": "Campaigns, PDF p.3",
+      "source_url": "https://ruinstars.com/assets/books/PvP%20Missions%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "PvP Missions; document version unconfirmed",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "RUIN-R348-03",
+      "title": "Final-mission supremacy with prior performance privileges",
+      "category": "Campaign",
+      "definition": "Earlier operation victories confer scenario selection, deployment priority and two additional initial tactical orders, but only the final mission determines the campaign winner.",
+      "section": "Campaigns, PDF p.3",
+      "source_url": "https://ruinstars.com/assets/books/PvP%20Missions%20-%20Ruinstars.pdf",
+      "system": "Ruinstars",
+      "edition": "PvP Missions; document version unconfirmed",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
