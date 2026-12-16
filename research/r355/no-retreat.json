@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "NR2011-R355-01",
+      "title": "Supply-dependent excess stacking disposal",
+      "category": "Movement",
+      "definition": "At phase or battle end the owner selects excess counters for removal; supplied excess enters the shattered pool, while unsupplied excess is destroyed.",
+      "section": "8.4.3",
+      "source_url": "https://www.gmtgames.com/noretreat/NoRetreat-Rules-FINAL.pdf",
+      "system": "No Retreat!",
+      "edition": "2011 GMT rules",
+      "status": "source-supported; unmerged"
+    },
+    {
+      "candidate_key": "NR2011-R355-02",
+      "title": "Defender-funded compulsory attack designation",
+      "category": "Combat",
+      "definition": "After voluntary targets are declared, the non-phasing player can spend one hand card per additional target to compel attacks during the same combat phase.",
+      "section": "10.1.2",
+      "source_url": "https://www.gmtgames.com/noretreat/NoRetreat-Rules-FINAL.pdf",
+      "system": "No Retreat!",
+      "edition": "2011 GMT rules",
+      "status": "source-supported; unmerged"
+    }
+  ],
+  "relationships": []
+}
