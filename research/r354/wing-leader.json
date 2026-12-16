@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "WL19-R354-01",
+      "title": "Strafing consumes staged ammunition rather than payload",
+      "category": "Resources",
+      "definition": "Each strafing attack advances ammunition from normal to low or low to exhausted; exhaustion requires withdrawal, whereas an earlier attack permits another pass.",
+      "section": "15.3.7",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; unmerged"
+    },
+    {
+      "candidate_key": "WL19-R354-02",
+      "title": "Bomber ammunition state exempts cohesion penalties",
+      "category": "Morale",
+      "definition": "Bombers acquire ammunition states through strafing but those states do not modify their cohesion tests.",
+      "section": "15.3.7",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; unmerged"
+    },
+    {
+      "candidate_key": "WL19-R354-03",
+      "title": "Leader unavailability triggers wing dissolution",
+      "category": "Command",
+      "definition": "A wing dissolves when its leader becomes unavailable, independently of whether the leader acquires a target.",
+      "section": "9.5.3",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf",
+      "system": "Wing Leader",
+      "edition": "7 April 2019 rules",
+      "status": "source-supported; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "WL19-R354-03",
+      "target": "WL-R137-07",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/wingleader/WL_Rulebook_07Apr19.pdf",
+      "section": "9.5.3",
+      "status": "candidate relationship"
+    }
+  ]
+}
