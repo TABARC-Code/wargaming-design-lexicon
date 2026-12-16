@@ -1,0 +1,47 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "USE-R353-01",
+      "title": "Zone-reset interception quota",
+      "category": "Naval",
+      "definition": "A defending warship may react again against the same active unit when it enters another zone, but cannot repeat that reaction in the same zone during that action.",
+      "section": "6.4.3.3",
+      "source_url": "https://www.gmtgames.com/US/USE_RulebookGMT2014-03-05.pdf",
+      "system": "Unconditional Surrender",
+      "edition": "2014 rulebook",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "USE-R353-02",
+      "title": "Invasion-specific interception ceiling",
+      "category": "Naval",
+      "definition": "Amphibious invasion permits only one interception per traversed sea zone or invasion hex, overriding the usual allowance for multiple defending units.",
+      "section": "6.4.3.3",
+      "source_url": "https://www.gmtgames.com/US/USE_RulebookGMT2014-03-05.pdf",
+      "system": "Unconditional Surrender",
+      "edition": "2014 rulebook",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "USE-R353-03",
+      "title": "Nonrecursive escort with cross-domain pairing",
+      "category": "Naval",
+      "definition": "An escorting warship cannot itself receive an escort; a convoy may nevertheless receive one air escort and one naval escort together.",
+      "section": "6.4.2.1",
+      "source_url": "https://www.gmtgames.com/US/USE_RulebookGMT2014-03-05.pdf",
+      "system": "Unconditional Surrender",
+      "edition": "2014 rulebook",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "USE-R353-02",
+      "target": "USE-R353-01",
+      "predicate": "contrasts_with",
+      "source_url": "https://www.gmtgames.com/US/USE_RulebookGMT2014-03-05.pdf",
+      "section": "6.4.3.3",
+      "status": "candidate relationship"
+    }
+  ]
+}
