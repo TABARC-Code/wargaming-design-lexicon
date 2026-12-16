@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "HBWW2-R359-01",
+      "title": "Single-action movement distance compensation",
+      "category": "Movement",
+      "definition": "Figures limited to one action move ten inches per movement action instead of six; figures with multiple actions retain the normal distance and can spend at most two actions moving.",
+      "section": "Movement, p.3",
+      "source_url": "https://herkybird.tynesidewargames.co.uk/download/WW2SkirmishSoloRules.pdf",
+      "system": "WW2 Skirmish Rules",
+      "edition": "4.3, February 2023",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
