@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "LHY-R361-01",
+      "title": "Asymmetric temporary cross-platoon attachment",
+      "category": "Activation",
+      "definition": "Armoured units sharing a hex with active infantry may temporarily join their activation; infantry cannot reciprocally join an armoured activation.",
+      "section": "7.2",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/LHY/LHYSeriesLivingRules.pdf#page=12",
+      "system": "The Last Hundred Yards",
+      "edition": "4.4, 19 October 2026",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "LHY-R361-02",
+      "title": "Skipped activation becomes reaction-only eligibility",
+      "category": "Activation",
+      "definition": "A platoon member that takes no action during its formation activation loses later proactive activation for that turn but retains reaction eligibility.",
+      "section": "7.3",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/LHY/LHYSeriesLivingRules.pdf#page=12",
+      "system": "The Last Hundred Yards",
+      "edition": "4.4, 19 October 2026",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "LHY-R361-03",
+      "title": "Reaction window forfeiture on handover",
+      "category": "Activation",
+      "definition": "Passing the reaction opportunity back to the opponent closes unused responses to the preceding activation.",
+      "section": "8.1 and coordination example",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/LHY/LHYSeriesLivingRules.pdf#page=12",
+      "system": "The Last Hundred Yards",
+      "edition": "4.4, 19 October 2026",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "LHY-R361-04",
+      "title": "Best-cohesion group withdrawal check",
+      "category": "Morale",
+      "definition": "A single withdrawal roll is tested against the highest cohesion among withdrawing units in a hex; failure consumes their action.",
+      "section": "8.3d",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/LHY/LHYSeriesLivingRules.pdf#page=12",
+      "system": "The Last Hundred Yards",
+      "edition": "4.4, 19 October 2026",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
