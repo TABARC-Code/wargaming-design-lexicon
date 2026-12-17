@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AC-R365-01",
+      "title": "Trajectory as uncertain position",
+      "definition": "A task force is represented by a line of possible locations rather than a known point; a station denotes a known location.",
+      "category": "Information",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022 reprint",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R365-02",
+      "title": "Shadow result with protected segment",
+      "definition": "A search result reduces a trajectory to three segments while retaining the searched hex; shorter trajectories instead gain an evasion marker if eligible.",
+      "category": "Information",
+      "section": "PDF page 54",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=54",
+      "system": "Atlantic Chase",
+      "edition": "2022 reprint",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R365-03",
+      "title": "Consumable transfer of segment selection",
+      "definition": "The target owner may spend an evasion marker to choose which trajectory segments are removed instead of the active player.",
+      "category": "Information",
+      "section": "PDF page 54",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=54",
+      "system": "Atlantic Chase",
+      "edition": "2022 reprint",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R365-04",
+      "title": "Initiative-triggered asymmetric weather transition",
+      "definition": "On initiative transfer, roll a D6: good weather becomes bad on 6, bad becomes good on 5 or 6.",
+      "category": "Environment",
+      "section": "PDF page 26",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=26",
+      "system": "Atlantic Chase",
+      "edition": "2022 reprint",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
