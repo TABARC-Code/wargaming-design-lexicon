@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "TSCW-R366-01",
+      "title": "Supply-gated projection of full control zone",
+      "definition": "A column projects full control only from a fully supplied settlement; otherwise its influence is restricted to supply tracing.",
+      "category": "Spatial control",
+      "section": "10.1, 10.6",
+      "source_url": "https://www.gmtgames.com/living_rules/TSCW_Rules_Lo-Res.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "2010 English rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R366-02",
+      "title": "Occupation negates supply interdiction",
+      "definition": "Friendly occupation permits a supply path through an otherwise interdicted hex.",
+      "category": "Spatial control",
+      "section": "10.3",
+      "source_url": "https://www.gmtgames.com/living_rules/TSCW_Rules_Lo-Res.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "2010 English rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R366-03",
+      "title": "Control ownership independent of projected influence",
+      "definition": "Territorial ownership changes through opposing ground-unit entry, not merely projected control.",
+      "category": "Spatial control",
+      "section": "10.7",
+      "source_url": "https://www.gmtgames.com/living_rules/TSCW_Rules_Lo-Res.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "2010 English rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R366-04",
+      "title": "Movement endpoint supply eligibility",
+      "definition": "Movement cannot finish at an unsupplied location except where settlement supply applies.",
+      "category": "Logistics",
+      "section": "9.2",
+      "source_url": "https://www.gmtgames.com/living_rules/TSCW_Rules_Lo-Res.pdf#page=10",
+      "system": "The Spanish Civil War",
+      "edition": "2010 English rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R366-05",
+      "title": "Aggregate before supply strength reduction",
+      "definition": "Combine affected combat strengths in a hex before applying the half-strength penalty.",
+      "category": "Logistics",
+      "section": "9.3",
+      "source_url": "https://www.gmtgames.com/living_rules/TSCW_Rules_Lo-Res.pdf#page=10",
+      "system": "The Spanish Civil War",
+      "edition": "2010 English rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
