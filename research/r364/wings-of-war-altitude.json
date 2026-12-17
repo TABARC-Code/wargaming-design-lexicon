@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "WOW-R364-01",
+      "title": "Altitude manoeuvre fuel override",
+      "definition": "Climbing costs two fuel points and diving costs one, independently of the selected speed marker.",
+      "category": "Movement",
+      "section": "Fuel",
+      "source_url": "https://images-cdn.fantasyflightgames.com/ffg_content/wings-of-war/media/dw-rulebook-en-web.pdf#page=13",
+      "system": "Wings of War",
+      "edition": "Dawn of War",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WOW-R364-02",
+      "title": "Asymmetric vertical pursuit eligibility",
+      "definition": "A pursuer may follow a target at its own altitude or one level below within one ruler, but not above or farther below.",
+      "category": "Movement",
+      "section": "Tailing",
+      "source_url": "https://images-cdn.fantasyflightgames.com/ffg_content/wings-of-war/media/dw-rulebook-en-web.pdf#page=13",
+      "system": "Wings of War",
+      "edition": "Dawn of War",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "WOW-R364-03",
+      "title": "Staged altitude loss through manoeuvre sequence",
+      "definition": "An overdive distributes two altitude-level reductions across the dive and subsequent straight manoeuvre; accumulated climb progress is cleared at the dive, with a special exception at ground level.",
+      "category": "Movement",
+      "section": "Overdive",
+      "source_url": "https://images-cdn.fantasyflightgames.com/ffg_content/wings-of-war/media/dw-rulebook-en-web.pdf#page=13",
+      "system": "Wings of War",
+      "edition": "Dawn of War",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
