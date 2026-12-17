@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "FG2-R362-01",
+      "title": "Lowest-current-health melee target selection",
+      "definition": "An automated creature engaged with several opponents selects the opponent with the least remaining health.",
+      "category": "Activation",
+      "section": "Creature Actions, steps 1–3",
+      "source_url": "https://www.ospreypublishing.com/media/ep5c2oi2/frostgrave_qrs-1.pdf#page=5",
+      "system": "Frostgrave",
+      "edition": "Second Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FG2-R362-02",
+      "title": "Ranged attack terminates creature activation",
+      "definition": "A creature with a missile weapon and an eligible target fires once and relinquishes its remaining action.",
+      "category": "Activation",
+      "section": "Creature Actions, steps 1–3",
+      "source_url": "https://www.ospreypublishing.com/media/ep5c2oi2/frostgrave_qrs-1.pdf#page=5",
+      "system": "Frostgrave",
+      "edition": "Second Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FG2-R362-03",
+      "title": "Post-random-movement visibility reassessment",
+      "definition": "After unguided movement, a creature with an unused action checks for visible opponents again; without one its activation ends.",
+      "category": "Activation",
+      "section": "Creature Actions, steps 1–3",
+      "source_url": "https://www.ospreypublishing.com/media/ep5c2oi2/frostgrave_qrs-1.pdf#page=5",
+      "system": "Frostgrave",
+      "edition": "Second Edition",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
