@@ -1,0 +1,27 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "SG-R363-01",
+      "title": "Division-specific mustering locations",
+      "definition": "Campaign setup assigns each division its own designated assembly locations.",
+      "category": "Campaign",
+      "section": "S1.1, War of Liberation",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf#page=7",
+      "system": "Strategy & Guile",
+      "edition": "v3.0",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "SG-R363-02",
+      "title": "Tiered campaign location victory values",
+      "definition": "Campaign map objectives carry either one or three victory points according to their designated importance.",
+      "category": "Campaign",
+      "section": "S1.1, War of Liberation",
+      "source_url": "https://www.perry-miniatures.com/wp-content/uploads/2024/09/v3.0-Strategy-and-Guile-Campaign-Rules.pdf#page=7",
+      "system": "Strategy & Guile",
+      "edition": "v3.0",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
