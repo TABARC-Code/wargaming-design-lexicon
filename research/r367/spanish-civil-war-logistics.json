@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "TSCW-R367-01",
+      "title": "Defence-only local supply",
+      "definition": "A settlement without a valid external supply route preserves defensive strength but does not restore offensive or movement capacity.",
+      "category": "Logistics",
+      "section": "9.6",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/spanishcw/TSCW_Living-Rules_v2_Final.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "Living Rules v2",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R367-02",
+      "title": "Regional supply-source partition",
+      "definition": "Northern Republican formations and other Republican formations must use separate designated ultimate supply networks.",
+      "category": "Logistics",
+      "section": "9.8",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/spanishcw/TSCW_Living-Rules_v2_Final.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "Living Rules v2",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R367-03",
+      "title": "Weighted strategic transport capacity",
+      "definition": "Transport allowances charge divisions one capacity unit, smaller formations half and headquarters two for rail transport.",
+      "category": "Logistics",
+      "section": "11.2–11.3",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/spanishcw/TSCW_Living-Rules_v2_Final.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "Living Rules v2",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "TSCW-R367-04",
+      "title": "Mutually exclusive strategic transport modes",
+      "definition": "A formation cannot use both rail and sea strategic transport during a single turn.",
+      "category": "Logistics",
+      "section": "11.2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/spanishcw/TSCW_Living-Rules_v2_Final.pdf#page=12",
+      "system": "The Spanish Civil War",
+      "edition": "Living Rules v2",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
