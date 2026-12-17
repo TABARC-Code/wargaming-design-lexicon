@@ -1,0 +1,104 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "OPR-R368-01",
+      "title": "Potential damage-to-durability cap",
+      "definition": "Limit theoretical wound output by model durability and class, rather than expected damage.",
+      "category": "Army construction",
+      "section": "Wounds to Toughness Ratio",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-02",
+      "title": "Separate attack-channel budgets",
+      "definition": "Evaluate ranged and close-combat output against independent caps.",
+      "category": "Army construction",
+      "section": "Wounds to Toughness Ratio",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-03",
+      "title": "Formation-dependent cap exceptions",
+      "definition": "Permit specified numbers of members to exceed the normal cap according to formation size and durability.",
+      "category": "Army construction",
+      "section": "Wounds to Toughness Ratio",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-04",
+      "title": "Upgrade-inclusive validation",
+      "definition": "Apply damage limits to possible upgraded configurations as well as the initial profile.",
+      "category": "Army construction",
+      "section": "Wounds to Toughness Ratio",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-05",
+      "title": "Durability-dependent formation size",
+      "definition": "Restrict permitted model counts according to durability and unit role.",
+      "category": "Army construction",
+      "section": "Unit Size Ratios",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-06",
+      "title": "Quantised rule parameters",
+      "definition": "Restrict numerical special-rule arguments to predefined discrete values.",
+      "category": "Army construction",
+      "section": "Special Rule Limits",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-07",
+      "title": "Conditional melee requirement",
+      "definition": "Require a close-combat weapon except where specified attack capabilities or mobility classifications exempt the unit.",
+      "category": "Army construction",
+      "section": "Mandatory Melee",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-08",
+      "title": "Cost-triggered cross-scale resizing",
+      "definition": "Automatically switch preferred single-model and three-model formations according to system-specific points thresholds.",
+      "category": "Army construction",
+      "section": "Army Skirmification",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "OPR-R368-09",
+      "title": "Difficulty-paired spell roles",
+      "definition": "Require an offensive spell and a support or hindrance spell at each difficulty tier.",
+      "category": "Army construction",
+      "section": "Spell List Limits",
+      "source_url": "https://army-forge.onepagerules.com/studio/docs/balval",
+      "system": "One Page Rules Army Forge Studio",
+      "edition": "Online documentation, accessed 2026-12-17",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
