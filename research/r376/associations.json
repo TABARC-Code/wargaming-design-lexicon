@@ -1,0 +1,206 @@
+{
+  "Advantage": [
+    [
+      "WG-0328",
+      "Modifies the resolution of a test."
+    ]
+  ],
+  "Disadvantage": [
+    [
+      "WG-0328",
+      "Modifies the resolution of a test."
+    ]
+  ],
+  "Advantage and disadvantage cancellation": [
+    [
+      "WG-0199",
+      "Cancels the special two-die selection procedure."
+    ]
+  ],
+  "Heroic Inspiration": [
+    [
+      "WG-0323",
+      "A limited benefit that can be spent, though it is not a numeric pool."
+    ]
+  ],
+  "Death Saving Throw": [
+    [
+      "WG-0188",
+      "Triggered by the zero-hit-point state."
+    ]
+  ],
+  "Armor Class": [
+    [
+      "WG-0330",
+      "Supplies the target number for an attack."
+    ]
+  ],
+  "Critical Hit": [
+    [
+      "WG-0178",
+      "Changes the number of damage dice."
+    ]
+  ],
+  "Surprise": [
+    [
+      "WG-0199",
+      "Changes initiative dice selection through disadvantage."
+    ]
+  ],
+  "Ready": [
+    [
+      "WG-0023",
+      "The initial preparation consumes an action."
+    ]
+  ],
+  "Disengage": [
+    [
+      "WG-0032",
+      "Prevents the opportunity-attack reaction caused by movement."
+    ]
+  ],
+  "Dodge": [
+    [
+      "WG-0199",
+      "Changes attack and Dexterity save dice selection."
+    ]
+  ],
+  "Help": [
+    [
+      "WG-0199",
+      "Grants advantage on an eligible roll."
+    ]
+  ],
+  "Hide": [
+    [
+      "WG-0271",
+      "Concealment can help establish the conditions for hiding."
+    ]
+  ],
+  "Opportunity Attack": [
+    [
+      "WG-0084",
+      "Triggered by leaving the relevant reach."
+    ]
+  ],
+  "Difficult Terrain": [
+    [
+      "WG-0451",
+      "Consumes additional movement allowance."
+    ]
+  ],
+  "Half Cover": [
+    [
+      "WG-0186",
+      "Improves armour class as well as Dexterity saves."
+    ]
+  ],
+  "Three-Quarters Cover": [
+    [
+      "WG-0186",
+      "Improves armour class as well as Dexterity saves."
+    ]
+  ],
+  "Total Cover": [
+    [
+      "WG-0144",
+      "Prevents direct targeting."
+    ]
+  ],
+  "Area of Effect": [
+    [
+      "WG-0144",
+      "Shape and eligibility determine affected targets."
+    ]
+  ],
+  "Temporary Hit Points": [
+    [
+      "WG-0188",
+      "A separate buffer and not an increase to normal hit points."
+    ]
+  ],
+  "Resistance": [
+    [
+      "WG-0225",
+      "Reduces damage by a type-dependent proportion."
+    ]
+  ],
+  "Vulnerability": [
+    [
+      "WG-0225",
+      "The damage increase is applied after resistance and other modifiers."
+    ]
+  ],
+  "Immunity": [
+    [
+      "WG-1072",
+      "Can prevent a specified condition as well as damage."
+    ]
+  ],
+  "Grappled": [
+    [
+      "WG-0451",
+      "Sets the affected creature's speed to zero."
+    ]
+  ],
+  "Incapacitated": [
+    [
+      "WG-0023",
+      "Prevents actions, bonus actions and reactions."
+    ]
+  ],
+  "Exhaustion": [
+    [
+      "WG-0451",
+      "Each level also reduces speed."
+    ]
+  ],
+  "Concentration": [
+    [
+      "WG-0183",
+      "Damage can force a Constitution saving throw."
+    ]
+  ],
+  "Concentration save": [
+    [
+      "WG-1228",
+      "Failure can end a sustained spell."
+    ]
+  ],
+  "Spell Slot": [
+    [
+      "WG-1085",
+      "Comparable spendable casting resources, with different recovery rules."
+    ]
+  ],
+  "Spell Attack": [
+    [
+      "WG-0154",
+      "A magical attack can be resolved by an attack roll."
+    ]
+  ],
+  "Spell Save DC": [
+    [
+      "WG-0183",
+      "Sets the target for a saving throw."
+    ]
+  ],
+  "Short Rest": [
+    [
+      "WG-0188",
+      "May restore hit points by spending Hit Point Dice."
+    ]
+  ],
+  "Long Rest": [
+    [
+      "WG-0188",
+      "Restores hit points under the rest rules."
+    ]
+  ],
+  "Spell duration": [
+    [
+      "WG-0027",
+      "Limits how long an effect remains in force."
+    ]
+  ]
+}

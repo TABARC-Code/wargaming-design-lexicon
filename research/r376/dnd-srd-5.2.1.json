@@ -1,0 +1,506 @@
+[
+  {
+    "key": "DND-R376-001",
+    "title": "D20 Test",
+    "anchor": "WG-0328",
+    "pages": "6,180",
+    "definition": "A common d20 procedure covers ability checks, saves and attack rolls. Add relevant modifiers and compare the total with the target number."
+  },
+  {
+    "key": "DND-R376-002",
+    "title": "Ability Check",
+    "anchor": "WG-0328",
+    "pages": "6,176",
+    "definition": "A creature tests an ability to resolve an uncertain task, adding proficiency when relevant."
+  },
+  {
+    "key": "DND-R376-003",
+    "title": "Difficulty Class",
+    "anchor": "WG-0330",
+    "pages": "6,181",
+    "definition": "The target number for an ability check or saving throw. A total meeting it succeeds."
+  },
+  {
+    "key": "DND-R376-004",
+    "title": "Proficiency Bonus",
+    "anchor": "WG-0328",
+    "pages": "6,8",
+    "definition": "A level or challenge-based bonus added to applicable tests. A bonus normally applies only once to the same roll."
+  },
+  {
+    "key": "DND-R376-005",
+    "title": "Skill Proficiency",
+    "anchor": "WG-0328",
+    "pages": "6,8–9,188",
+    "definition": "Training lets a creature add its proficiency bonus to checks using the relevant skill."
+  },
+  {
+    "key": "DND-R376-006",
+    "title": "Expertise",
+    "anchor": "WG-0328",
+    "pages": "8,182",
+    "definition": "Certain features double the proficiency bonus for specified skill checks."
+  },
+  {
+    "key": "DND-R376-007",
+    "title": "Advantage",
+    "anchor": "WG-0199",
+    "pages": "6–8,177",
+    "definition": "Roll two d20s and keep the higher result on the affected test. This is not a reroll of a completed test."
+  },
+  {
+    "key": "DND-R376-008",
+    "title": "Disadvantage",
+    "anchor": "WG-0199",
+    "pages": "6–8,181",
+    "definition": "Roll two d20s and keep the lower result on the affected test. The link to reroll is a comparison of dice manipulation only."
+  },
+  {
+    "key": "DND-R376-009",
+    "title": "Advantage and disadvantage cancellation",
+    "anchor": "WG-0328",
+    "pages": "8",
+    "definition": "Having both on a roll removes both, regardless of how many sources grant either."
+  },
+  {
+    "key": "DND-R376-010",
+    "title": "Heroic Inspiration",
+    "anchor": "WG-0196",
+    "pages": "8,183",
+    "definition": "A player can spend this benefit to reroll a die immediately after rolling it and must use the new result."
+  },
+  {
+    "key": "DND-R376-011",
+    "title": "Saving Throw",
+    "anchor": "WG-0183",
+    "pages": "7,189",
+    "definition": "A threatened creature rolls to resist an effect. The effect specifies what happens on success or failure."
+  },
+  {
+    "key": "DND-R376-012",
+    "title": "Death Saving Throw",
+    "anchor": "WG-0183",
+    "pages": "17–18,181",
+    "definition": "At zero hit points, a player character normally rolls at the start of each turn. Three successes stabilise and three failures kill."
+  },
+  {
+    "key": "DND-R376-013",
+    "title": "Attack Roll",
+    "anchor": "WG-0182",
+    "pages": "7,15,177",
+    "definition": "A d20 attack total is compared with the target's armour class. Meeting or exceeding it hits."
+  },
+  {
+    "key": "DND-R376-014",
+    "title": "Armor Class",
+    "anchor": "WG-0186",
+    "pages": "7,177",
+    "definition": "The target number for an attack roll. The base calculation is 10 plus Dexterity modifier, with other calculations or modifiers possible."
+  },
+  {
+    "key": "DND-R376-015",
+    "title": "Critical Hit",
+    "anchor": "WG-0192",
+    "pages": "7,16",
+    "definition": "A natural 20 on an attack hits and rolls the attack's damage dice twice, including applicable extra damage dice."
+  },
+  {
+    "key": "DND-R376-016",
+    "title": "Natural 1 on attack",
+    "anchor": "WG-0182",
+    "pages": "7",
+    "definition": "A natural 1 on an attack roll misses regardless of modifiers. Other d20 tests do not inherit this attack rule."
+  },
+  {
+    "key": "DND-R376-017",
+    "title": "Initiative",
+    "anchor": "WG-0043",
+    "pages": "13,184",
+    "definition": "Combatants make Dexterity checks to establish turn order. The order generally remains the same each round."
+  },
+  {
+    "key": "DND-R376-018",
+    "title": "Surprise",
+    "anchor": "WG-0043",
+    "pages": "13,184",
+    "definition": "A combatant surprised at the start of combat has disadvantage on its initiative roll."
+  },
+  {
+    "key": "DND-R376-019",
+    "title": "Action",
+    "anchor": "WG-0023",
+    "pages": "10,176",
+    "definition": "A creature normally takes one action on its turn, choosing from available actions or a feature."
+  },
+  {
+    "key": "DND-R376-020",
+    "title": "Bonus Action",
+    "anchor": "WG-0023",
+    "pages": "10,178",
+    "definition": "A creature can take one bonus action on its turn only when a feature permits it."
+  },
+  {
+    "key": "DND-R376-021",
+    "title": "Reaction",
+    "anchor": "WG-0032",
+    "pages": "10,187",
+    "definition": "A response to a specified trigger, available once until the start of the creature's next turn."
+  },
+  {
+    "key": "DND-R376-022",
+    "title": "Ready",
+    "anchor": "WG-0032",
+    "pages": "10,187",
+    "definition": "An action prepares a response to a specified trigger. Taking the prepared response uses a reaction."
+  },
+  {
+    "key": "DND-R376-023",
+    "title": "Attack action",
+    "anchor": "WG-0154",
+    "pages": "10,177",
+    "definition": "Taking this action makes an attack, with additional attacks possible through features."
+  },
+  {
+    "key": "DND-R376-024",
+    "title": "Dash",
+    "anchor": "WG-0451",
+    "pages": "10,180",
+    "definition": "An action grants extra movement for the current turn equal to the creature's speed after applicable adjustments."
+  },
+  {
+    "key": "DND-R376-025",
+    "title": "Disengage",
+    "anchor": "WG-0114",
+    "pages": "10,181",
+    "definition": "Taking this action prevents the creature's movement from provoking opportunity attacks for the rest of the turn."
+  },
+  {
+    "key": "DND-R376-026",
+    "title": "Dodge",
+    "anchor": "WG-0185",
+    "pages": "10,181",
+    "definition": "Until the start of its next turn, a dodging creature imposes disadvantage on attacks from attackers it can see and has advantage on Dexterity saves, subject to conditions."
+  },
+  {
+    "key": "DND-R376-027",
+    "title": "Help",
+    "anchor": "WG-0328",
+    "pages": "10,183",
+    "definition": "An action can assist an ally with a check or an attack under the stated eligibility rules, granting advantage."
+  },
+  {
+    "key": "DND-R376-028",
+    "title": "Hide",
+    "anchor": "WG-0356",
+    "pages": "10,183",
+    "definition": "A creature meeting the hiding requirements makes a Dexterity Stealth check. Success gives the Invisible condition with specified ending triggers."
+  },
+  {
+    "key": "DND-R376-029",
+    "title": "Search",
+    "anchor": "WG-0756",
+    "pages": "10,187",
+    "definition": "An action uses a Wisdom check to discern something, with the relevant skill depending on the task."
+  },
+  {
+    "key": "DND-R376-030",
+    "title": "Study",
+    "anchor": "WG-0328",
+    "pages": "10,189",
+    "definition": "An action uses an Intelligence check to recall or analyse information."
+  },
+  {
+    "key": "DND-R376-031",
+    "title": "Magic action",
+    "anchor": "WG-0023",
+    "pages": "10,185",
+    "definition": "An action used to cast an action-time spell or activate certain magical features or items."
+  },
+  {
+    "key": "DND-R376-032",
+    "title": "Opportunity Attack",
+    "anchor": "WG-0032",
+    "pages": "15,186",
+    "definition": "A visible creature leaving reach can trigger a reaction to make one melee attack immediately before it leaves, subject to exceptions."
+  },
+  {
+    "key": "DND-R376-033",
+    "title": "Difficult Terrain",
+    "anchor": "WG-0257",
+    "pages": "14,181",
+    "definition": "Each foot travelled costs one additional foot of movement, even when several sources make the space difficult."
+  },
+  {
+    "key": "DND-R376-034",
+    "title": "Speed",
+    "anchor": "WG-0095",
+    "pages": "14,188",
+    "definition": "A creature's speed determines its movement allowance. Different movement modes can have different speeds."
+  },
+  {
+    "key": "DND-R376-035",
+    "title": "Half Cover",
+    "anchor": "WG-0141",
+    "pages": "15,179",
+    "definition": "Half cover grants +2 to armour class and Dexterity saving throws against effects originating across the cover."
+  },
+  {
+    "key": "DND-R376-036",
+    "title": "Three-Quarters Cover",
+    "anchor": "WG-0142",
+    "pages": "15,179",
+    "definition": "Three-quarters cover grants +5 to armour class and Dexterity saving throws against effects originating across the cover."
+  },
+  {
+    "key": "DND-R376-037",
+    "title": "Total Cover",
+    "anchor": "WG-0140",
+    "pages": "15,179",
+    "definition": "A fully covered target cannot be targeted directly by an attack or spell, though some areas can reach it."
+  },
+  {
+    "key": "DND-R376-038",
+    "title": "Area of Effect",
+    "anchor": "WG-0200",
+    "pages": "177",
+    "definition": "An effect occupies a defined shape such as a cone or sphere and affects eligible targets within it."
+  },
+  {
+    "key": "DND-R376-039",
+    "title": "Reach",
+    "anchor": "WG-0084",
+    "pages": "15,186",
+    "definition": "The distance within which a creature can make a melee attack. Some attacks have greater reach than the usual five feet."
+  },
+  {
+    "key": "DND-R376-040",
+    "title": "Unseen Target",
+    "anchor": "WG-0144",
+    "pages": "15",
+    "definition": "An attack against a target the attacker cannot see has disadvantage and misses if the chosen location is wrong."
+  },
+  {
+    "key": "DND-R376-041",
+    "title": "Hit Points",
+    "anchor": "WG-0188",
+    "pages": "16,183",
+    "definition": "A creature has current and maximum hit points. Damage reduces them and healing restores them up to the maximum."
+  },
+  {
+    "key": "DND-R376-042",
+    "title": "Temporary Hit Points",
+    "anchor": "WG-0226",
+    "pages": "18,190",
+    "definition": "A separate buffer absorbs damage before ordinary hit points. New temporary points replace or leave the existing amount."
+  },
+  {
+    "key": "DND-R376-043",
+    "title": "Healing",
+    "anchor": "WG-0230",
+    "pages": "17",
+    "definition": "Restores hit points up to the creature's maximum. Healing at zero can restore consciousness."
+  },
+  {
+    "key": "DND-R376-044",
+    "title": "Resistance",
+    "anchor": "WG-0178",
+    "pages": "17,187",
+    "definition": "Damage of a resisted type is halved, rounding down. Multiple applicable resistances to the same damage do not stack."
+  },
+  {
+    "key": "DND-R376-045",
+    "title": "Vulnerability",
+    "anchor": "WG-0178",
+    "pages": "17,191",
+    "definition": "Damage of a vulnerable type is doubled. Apply resistance before vulnerability when both apply."
+  },
+  {
+    "key": "DND-R376-046",
+    "title": "Immunity",
+    "anchor": "WG-0178",
+    "pages": "17",
+    "definition": "Immunity prevents damage of the specified type or the specified condition. This is a stronger prevention case."
+  },
+  {
+    "key": "DND-R376-047",
+    "title": "Condition",
+    "anchor": "WG-1072",
+    "pages": "179",
+    "definition": "A temporary game state with defined effects. Multiple instances of a condition do not normally intensify its effects."
+  },
+  {
+    "key": "DND-R376-048",
+    "title": "Grappled",
+    "anchor": "WG-1072",
+    "pages": "182",
+    "definition": "The creature's speed becomes zero. The condition ends under specified circumstances, including the grappler being incapacitated."
+  },
+  {
+    "key": "DND-R376-049",
+    "title": "Prone",
+    "anchor": "WG-1072",
+    "pages": "186",
+    "definition": "A prone creature has restricted movement and attacks affected by position. Standing normally costs half its speed."
+  },
+  {
+    "key": "DND-R376-050",
+    "title": "Frightened",
+    "anchor": "WG-1072",
+    "pages": "182",
+    "definition": "While the source is in sight, ability checks and attacks have disadvantage. The creature cannot willingly move closer to the source."
+  },
+  {
+    "key": "DND-R376-051",
+    "title": "Incapacitated",
+    "anchor": "WG-1072",
+    "pages": "184",
+    "definition": "The creature cannot take actions, bonus actions or reactions, and its concentration ends."
+  },
+  {
+    "key": "DND-R376-052",
+    "title": "Exhaustion",
+    "anchor": "WG-1072",
+    "pages": "181",
+    "definition": "Each level reduces d20 tests by twice the level and speed by five feet per level. Level six causes death."
+  },
+  {
+    "key": "DND-R376-053",
+    "title": "Concentration",
+    "anchor": "WG-1228",
+    "pages": "179",
+    "definition": "Some effects require sustained focus. Damage triggers a Constitution save and beginning another concentration effect ends the previous one."
+  },
+  {
+    "key": "DND-R376-054",
+    "title": "Spell Slot",
+    "anchor": "WG-0323",
+    "pages": "104,188",
+    "definition": "A spellcaster expends a slot of sufficient level to cast a prepared spell of level one or higher, subject to feature exceptions."
+  },
+  {
+    "key": "DND-R376-055",
+    "title": "Cantrip",
+    "anchor": "WG-0323",
+    "pages": "104,178",
+    "definition": "A level-zero spell can be cast without expending a spell slot."
+  },
+  {
+    "key": "DND-R376-056",
+    "title": "Ritual Casting",
+    "anchor": "WG-0323",
+    "pages": "104,187",
+    "definition": "An eligible prepared ritual spell takes ten extra minutes to cast as a ritual and does not expend a slot."
+  },
+  {
+    "key": "DND-R376-057",
+    "title": "Spell Attack",
+    "anchor": "WG-0182",
+    "pages": "7,104–106,188",
+    "definition": "A spell can require an attack roll using the caster's spellcasting modifier and proficiency bonus."
+  },
+  {
+    "key": "DND-R376-058",
+    "title": "Spell Save DC",
+    "anchor": "WG-0330",
+    "pages": "7,104–106",
+    "definition": "A spell's saving throw target is normally 8 plus the spellcasting ability modifier and proficiency bonus."
+  },
+  {
+    "key": "DND-R376-059",
+    "title": "Short Rest",
+    "anchor": "WG-0698",
+    "pages": "16–17,187",
+    "definition": "A period of downtime lasting at least an hour allows spending hit point dice to recover and may restore features."
+  },
+  {
+    "key": "DND-R376-060",
+    "title": "Long Rest",
+    "anchor": "WG-0698",
+    "pages": "16,185",
+    "definition": "Extended downtime normally lasting at least eight hours restores hit points and specified resources, subject to rest interruption rules."
+  },
+  {
+    "key": "DND-R376-061",
+    "title": "Experience Points",
+    "anchor": "WG-1209",
+    "pages": "23,182",
+    "definition": "Awarded experience accumulates towards level thresholds. Awards can come from overcoming challenges beyond defeating foes."
+  },
+  {
+    "key": "DND-R376-062",
+    "title": "Blinded",
+    "anchor": "WG-1072",
+    "pages": "177",
+    "definition": "A blinded creature cannot see, automatically fails checks requiring sight, attacks with disadvantage and grants advantage to attackers."
+  },
+  {
+    "key": "DND-R376-063",
+    "title": "Charmed",
+    "anchor": "WG-1072",
+    "pages": "178",
+    "definition": "The charmed creature cannot attack the charmer or target it with damaging effects. The charmer has advantage on social ability checks against it."
+  },
+  {
+    "key": "DND-R376-064",
+    "title": "Poisoned",
+    "anchor": "WG-1072",
+    "pages": "186",
+    "definition": "A poisoned creature has disadvantage on attack rolls and ability checks."
+  },
+  {
+    "key": "DND-R376-065",
+    "title": "Restrained",
+    "anchor": "WG-1072",
+    "pages": "187",
+    "definition": "A restrained creature has zero speed, attacks with disadvantage, grants advantage to attackers and has disadvantage on Dexterity saves."
+  },
+  {
+    "key": "DND-R376-066",
+    "title": "Unconscious",
+    "anchor": "WG-1072",
+    "pages": "191",
+    "definition": "An unconscious creature is incapacitated, prone and unaware of its surroundings, with additional attack and saving throw effects."
+  },
+  {
+    "key": "DND-R376-067",
+    "title": "Stunned",
+    "anchor": "WG-1072",
+    "pages": "189",
+    "definition": "A stunned creature is incapacitated, cannot move and automatically fails Strength and Dexterity saves. Attacks against it have advantage."
+  },
+  {
+    "key": "DND-R376-068",
+    "title": "Invisible",
+    "anchor": "WG-1072",
+    "pages": "185",
+    "definition": "An invisible creature is difficult to perceive and gains specified initiative and attack benefits. Effects that see it can negate relevant benefits."
+  },
+  {
+    "key": "DND-R376-069",
+    "title": "Spellcasting focus",
+    "anchor": "WG-0312",
+    "pages": "105–106,188",
+    "definition": "An eligible focus can replace certain material components. Costly or consumed components still have to be supplied as required."
+  },
+  {
+    "key": "DND-R376-070",
+    "title": "Concentration save",
+    "anchor": "WG-0183",
+    "pages": "179",
+    "definition": "Taking damage while concentrating calls for a Constitution save, normally DC 10 or half the damage, whichever is higher, up to DC 30."
+  },
+  {
+    "key": "DND-R376-071",
+    "title": "Spell duration",
+    "anchor": "WG-1228",
+    "pages": "106",
+    "definition": "A spell specifies how long its effect persists. Instantaneous effects do not continue after resolving."
+  },
+  {
+    "key": "DND-R376-072",
+    "title": "Spell target",
+    "anchor": "WG-0144",
+    "pages": "106",
+    "definition": "A spell specifies eligible targets and range. An invalid target is subject to the spell targeting rules."
+  }
+]
