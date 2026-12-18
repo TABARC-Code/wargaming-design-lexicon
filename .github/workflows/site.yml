@@ -19,6 +19,7 @@ jobs:
       - run: python -m unittest discover -s tools -p 'test_*.py'
       - run: python tools/validate_site.py
       - run: python tools/build_dnd_crosswalk.py --check
+      - run: python tools/build_cleric_domains.py --check
   deploy:
     if: github.event_name != 'pull_request' && vars.PUBLISH_LEXICON_SITE == 'true'
     needs: validate
@@ -31,6 +32,7 @@ jobs:
       - run: |
           cp data/terms.csv site/terms.csv
           cp research/r376/crosswalk.csv site/dnd-crosswalk.csv
+          cp research/r377/crosswalk.csv site/cleric-domains.csv
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

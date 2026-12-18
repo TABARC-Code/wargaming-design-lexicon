@@ -118,3 +118,5 @@ The [r327 fatigue and attrition supplement](research/r327/fatigue-attrition.json
 ## D&D concept comparisons
 
 The [D&D SRD 5.2.1 crosswalk](research/r376/README.md) places roleplaying mechanics beside related WG concepts. The browser searches these comparisons and displays them in concept details. The crosswalk remains a research supplement and leaves the published WG identifiers unchanged.
+
+The [Cleric Divine Domains](research/r377/README.md) are indexed separately by associated concept. Their book sources and thematic links are recorded in the browser alongside the SRD comparisons.
