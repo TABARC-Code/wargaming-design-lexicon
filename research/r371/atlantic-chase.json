@@ -1,0 +1,159 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AC-R371-01",
+      "title": "Bounded uncertainty length",
+      "definition": "A plotted force route contains between one and fifteen segments.",
+      "category": "Operational",
+      "section": "PDF page 16",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=16",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-02",
+      "title": "Force-specific spatial exclusivity",
+      "definition": "A route cannot revisit a hex, although separate forces may share it.",
+      "category": "Operational",
+      "section": "PDF page 16",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=16",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-03",
+      "title": "Representation-dependent terrain eligibility",
+      "definition": "Port boxes accept stationary forces but not route segments.",
+      "category": "Operational",
+      "section": "PDF page 16",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=16",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-04",
+      "title": "Unbranched uncertainty topology",
+      "definition": "A route must form one connected line without branches.",
+      "category": "Operational",
+      "section": "PDF page 16",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=16",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-05",
+      "title": "Uncapped initiative retention",
+      "definition": "The active player may repeat completed actions until initiative is lost.",
+      "category": "Operational",
+      "section": "PDF page 26",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=26",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-06",
+      "title": "Representation-bound intelligence",
+      "definition": "Intelligence attaches to route segments rather than stationary forces.",
+      "category": "Operational",
+      "section": "PDF page 22",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=22",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-07",
+      "title": "Localised intelligence capacity",
+      "definition": "Each route segment accepts at most one intelligence marker.",
+      "category": "Operational",
+      "section": "PDF page 22",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=22",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-08",
+      "title": "Intelligence-gated action denial",
+      "definition": "A force with attached intelligence cannot complete its mission through the Completion action.",
+      "category": "Operational",
+      "section": "PDF page 22",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=22",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-09",
+      "title": "Automatic dependent-marker removal",
+      "definition": "Deleting a route segment also deletes its attached intelligence.",
+      "category": "Operational",
+      "section": "PDF page 22",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=22",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-10",
+      "title": "Intelligence-limited uncertainty reduction",
+      "definition": "Removing intelligence during Time Lapse caps contraction by force speed and permits removal of only one intelligence marker.",
+      "category": "Operational",
+      "section": "PDF page 21",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=21",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-11",
+      "title": "Weather-dependent resolution substitution",
+      "definition": "Poor weather substitutes a separate die roll per affected force for speed-based contraction.",
+      "category": "Operational",
+      "section": "PDF page 21",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=21",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-12",
+      "title": "Geographic resolution choice",
+      "definition": "In good weather a route partly on the Arctic Line permits either random or speed-based contraction.",
+      "category": "Operational",
+      "section": "PDF page 21",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=21",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-13",
+      "title": "Intelligence-triggered interruption",
+      "definition": "Attached intelligence permits interruption of specified active-force actions.",
+      "category": "Operational",
+      "section": "PDF page 22",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=22",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R371-14",
+      "title": "Retrospective positional selection",
+      "definition": "When contraction removes the entire route, establish a stationary force in one of its former segments.",
+      "category": "Operational",
+      "section": "PDF page 20",
+      "source_url": "https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/AtlanticChase/AC_RuleBook_2022.pdf#page=20",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
