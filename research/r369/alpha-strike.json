@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AS-R369-01",
+      "title": "Dynamic proportional movement",
+      "definition": "Recalculate movement batches from remaining unmoved units; larger side moves floor of remaining ratio per opposing unit.",
+      "category": "Movement",
+      "section": "PDF page 15",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=15",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AS-R369-02",
+      "title": "Conditional minimum movement",
+      "definition": "Mobile units retain two inches of movement despite cost modifiers, but cannot enter forbidden terrain.",
+      "category": "Movement",
+      "section": "PDF page 15",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=15",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AS-R369-03",
+      "title": "Elevation-independent endpoint exclusion",
+      "definition": "Final positions cannot overlap horizontally even at different heights.",
+      "category": "Movement",
+      "section": "PDF page 15",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=15",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AS-R369-04",
+      "title": "Rounded formation qualification",
+      "definition": "Convert percentage requirements to integer unit counts using ceiling rounding.",
+      "category": "Army construction",
+      "section": "PDF page 38",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=38",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AS-R369-05",
+      "title": "Exclusive formation classification",
+      "definition": "Select one formation benefit package even when multiple qualification sets are met.",
+      "category": "Army construction",
+      "section": "PDF page 38",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=38",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AS-R369-06",
+      "title": "Homogeneous role qualification override",
+      "definition": "An entire formation sharing its specified ideal role bypasses ordinary eligibility criteria.",
+      "category": "Army construction",
+      "section": "PDF page 38",
+      "source_url": "https://battletech.com/wp-content/uploads/2026/01/Alpha-Strike-Box-Set-Quick-Start-Rulebook-3rd-Print-12-29a.pdf#page=38",
+      "system": "BattleTech Alpha Strike",
+      "edition": "Quick-Start Rulebook third printing",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
