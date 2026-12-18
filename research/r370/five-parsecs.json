@@ -1,0 +1,115 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "FP-R370-01",
+      "title": "Initial patron mission guarantee",
+      "definition": "Each starting employer supplies a first-turn contract.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-02",
+      "title": "Geographically persistent contact network",
+      "definition": "Completed employment establishes a contact tied to the current world.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-03",
+      "title": "Cumulative contact modifier",
+      "definition": "Each known local employer adds one to the employment search roll.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-04",
+      "title": "Persistent patron benefits",
+      "definition": "Generate employer benefits on acquisition and retain them.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-05",
+      "title": "Per-contract risk regeneration",
+      "definition": "Generate other employment conditions anew for each offer.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-06",
+      "title": "Mandatory fallback encounter",
+      "definition": "Use an opportunity encounter when no other battle is scheduled.",
+      "category": "Campaign",
+      "section": "Campaign rules FAQ",
+      "source_url": "https://modiphius.net/en-us/pages/five-parsecs-faq",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-07",
+      "title": "Failure-triggered contact loss",
+      "definition": "An unsuccessful contract removes its established employer from the contact list.",
+      "category": "Campaign",
+      "section": "Patron explanation",
+      "source_url": "https://nordicweasel.posthaven.com/five-parsecs-from-home-patron-explanation",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-08",
+      "title": "Risk-free contract refusal",
+      "definition": "Declining an offer from an established employer does not remove the contact.",
+      "category": "Campaign",
+      "section": "Patron explanation",
+      "source_url": "https://nordicweasel.posthaven.com/five-parsecs-from-home-patron-explanation",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-09",
+      "title": "Concurrent deadline-bound contracts",
+      "definition": "Accept overlapping assignments when their deadlines permit; expiry counts as failure.",
+      "category": "Campaign",
+      "section": "Patron explanation",
+      "source_url": "https://nordicweasel.posthaven.com/five-parsecs-from-home-patron-explanation",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "FP-R370-10",
+      "title": "Threshold-dependent employer discovery",
+      "definition": "A search total of five yields one offer; six or higher yields an established and a new employer offer, where applicable.",
+      "category": "Campaign",
+      "section": "Patron explanation",
+      "source_url": "https://nordicweasel.posthaven.com/five-parsecs-from-home-patron-explanation",
+      "system": "Five Parsecs from Home",
+      "edition": "Third edition FAQ / designer clarification",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
