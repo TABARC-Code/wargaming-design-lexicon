@@ -1,0 +1,49 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AC-R372-01",
+      "title": "Trajectory-based positional uncertainty",
+      "definition": "A visible route represents an unresolved location shared by both players.",
+      "category": "Operational",
+      "section": "PDF page 14",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=14",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R372-02",
+      "title": "Point-state positional certainty",
+      "definition": "A stationary marker establishes a force at a specific map location.",
+      "category": "Operational",
+      "section": "PDF page 14",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=14",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R372-03",
+      "title": "Remote intelligence exploitation",
+      "definition": "Signals converts an enemy route into a stationary force at a selected intelligence marker without requiring a friendly force there.",
+      "category": "Operational",
+      "section": "PDF page 40",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=40",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R372-04",
+      "title": "State-transition attachment inheritance",
+      "definition": "Converting a stationary force into a route transfers its contact marker to the replacement segment.",
+      "category": "Operational",
+      "section": "PDF page 44",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=44",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
