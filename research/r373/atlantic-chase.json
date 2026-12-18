@@ -1,0 +1,126 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AC-R373-01",
+      "title": "Deferred force composition",
+      "definition": "An empty opposing force receives a scenario-generated roster when an interaction requires actual ships.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-02",
+      "title": "Provisional unidentified movement rate",
+      "definition": "An unresolved opposing roster uses the very slow movement classification.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-03",
+      "title": "Outcome-triggered force identification",
+      "definition": "A successful strike resolves an unknown roster; an unsuccessful strike does not.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-04",
+      "title": "Irreversible empty-force removal",
+      "definition": "An identified force that loses its entire roster is removed instead of becoming unknown again.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-05",
+      "title": "Narrative outcome grading",
+      "definition": "Scenario results select ordered narrative outcomes rather than a simple win or loss.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-06",
+      "title": "Soft-priority automated instructions",
+      "definition": "Solo behavioural instructions permit minimal deviations when compliance is impractical.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-07",
+      "title": "Hierarchical route optimisation",
+      "definition": "Avoiding intelligence exposure outranks route shortening in automated movement.",
+      "category": "Operational",
+      "section": "PDF page 2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=2",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-08",
+      "title": "Cumulative roster class ceiling",
+      "definition": "Previously removed and completed ships count against scenario-wide class limits.",
+      "category": "Operational",
+      "section": "PDF page 53",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=53",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-09",
+      "title": "Exhausted class substitution",
+      "definition": "A generated ship from an exhausted class is replaced by a light cruiser.",
+      "category": "Operational",
+      "section": "PDF page 53",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=53",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-10",
+      "title": "Progress-indexed opponent action distribution",
+      "definition": "Completed convoy deliveries select the probability row for subsequent opposing actions.",
+      "category": "Operational",
+      "section": "PDF page 53",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=53",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R373-11",
+      "title": "Reinforcement opportunity cost",
+      "definition": "Each deployed reinforcement ship increases a tally affecting scenario outcome.",
+      "category": "Operational",
+      "section": "PDF page 33",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Solo_scenarios_2022.pdf#page=33",
+      "system": "Atlantic Chase",
+      "edition": "2022",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": []
+}
