@@ -1,0 +1,88 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "AC-R374-01",
+      "title": "Failure-driven initiative compensation",
+      "definition": "Failed attempts to gain initiative accumulate a bonus for later attempts.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R374-02",
+      "title": "Defensive compensation for declined action",
+      "definition": "Declining an initiative seizure opportunity awards a defensive marker without increasing the failure tally.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R374-03",
+      "title": "Environment-scaled resource expenditure",
+      "definition": "Spending a defensive marker adds one in good weather or two in bad weather to an initiative attempt.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R374-04",
+      "title": "Geographic modifier substitution",
+      "definition": "A force touching the Arctic Line may use the bad-weather expenditure bonus despite good weather.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R374-05",
+      "title": "Initiative-transfer modifier reset",
+      "definition": "The accumulated failure bonus returns to zero when initiative changes hands.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "AC-R374-06",
+      "title": "Incumbent-favouring initiative tie",
+      "definition": "Equal opposed initiative rolls leave control with the current active player.",
+      "category": "Operational",
+      "section": "Printed page 26",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "system": "Atlantic Chase",
+      "edition": "2021",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "AC-R374-04",
+      "target": "AC-R374-03",
+      "predicate": "requires",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "section": "Initiative modifiers",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "AC-R374-05",
+      "target": "AC-R374-01",
+      "predicate": "requires",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/AtlanticChase/AC_Rule_Book_May_9_2021.pdf#page=27",
+      "section": "Initiative failure tally",
+      "status": "candidate relationship"
+    }
+  ]
+}
