@@ -1,0 +1,96 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "UK43-R375-01",
+      "title": "Retreat distance disruption threshold",
+      "definition": "A withdrawal of at least two hexes in one resolution imposes disruption.",
+      "category": "Operational",
+      "section": "13.1",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=12",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R375-02",
+      "title": "Voluntary disruption escalation",
+      "definition": "A player may worsen disruption to full retreat to regain ordinary movement allowance.",
+      "category": "Operational",
+      "section": "13.3.1",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=12",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R375-03",
+      "title": "Proximity-dependent staged recovery",
+      "definition": "Recovery removes one severity level automatically away from enemy combat units; adjacency instead requires a quality-modified roll.",
+      "category": "Operational",
+      "section": "13.4",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=12",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R375-04",
+      "title": "Retreat shortfall paid in steps",
+      "definition": "At eligible destinations, a withdrawing stack can exchange one strength step per omitted hex after moving at least one hex.",
+      "category": "Operational",
+      "section": "12.3",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=11",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R375-05",
+      "title": "Repeated retreat resolution by attack type",
+      "definition": "A second withdrawal from mobile assault escalates status rather than applying the elimination rule for repeated ordinary combat.",
+      "category": "Operational",
+      "section": "15.3",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=15",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    },
+    {
+      "candidate_key": "UK43-R375-06",
+      "title": "Shared or individual disengagement roll",
+      "definition": "The owner chooses a common withdrawal roll for a stack or separate rolls for its members.",
+      "category": "Operational",
+      "section": "27.2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=21",
+      "system": "Ukraine '43",
+      "edition": "2nd edition, May 2017 rules",
+      "status": "source-supported; canonical comparison pending; unmerged"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "UK43-R375-02",
+      "target": "UK43-R375-01",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=12",
+      "section": "13.1–13.3",
+      "status": "candidate relationship"
+    },
+    {
+      "source": "UK43-R375-03",
+      "target": "UK43-R375-02",
+      "predicate": "combines_with",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=12",
+      "section": "13.3–13.4",
+      "status": "candidate relationship"
+    }
+  ],
+  "edition_observations": [
+    {
+      "earlier": "First edition: two movement/combat sequences separated by reaction.",
+      "later": "Second edition: one movement/combat sequence.",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=24",
+      "section": "Designer's notes"
+    }
+  ]
+}
