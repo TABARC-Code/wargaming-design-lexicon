@@ -1,0 +1,81 @@
+{
+  "candidates": [
+    {
+      "candidate_key": "UK43-20261219-Z1",
+      "title": "Intersecting control bonds",
+      "definition": "Overlapping opposing barriers remain mutually impassable until one is cancelled.",
+      "section": "7.4",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    },
+    {
+      "candidate_key": "UK43-20261219-Z2",
+      "title": "Boundary-anchored control bond",
+      "definition": "A friendly map edge can replace one unit as the anchor of a hexside barrier.",
+      "section": "7.5.1",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    },
+    {
+      "candidate_key": "UK43-20261219-Z3",
+      "title": "Disruption-dependent bond eligibility",
+      "definition": "Disruption removes the ability to establish a control barrier without removing ordinary local control.",
+      "section": "7.1, 13.2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    },
+    {
+      "candidate_key": "UK43-20261219-Z4",
+      "title": "Post-combat barrier exception",
+      "definition": "An advancing attacker may breach a control barrier only when entering the defender's former hex.",
+      "section": "7.2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    },
+    {
+      "candidate_key": "UK43-20261219-Z5",
+      "title": "Control bond terrain interruption",
+      "definition": "A barrier cannot span two river boundaries or an entirely maritime boundary.",
+      "section": "7.6",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    },
+    {
+      "candidate_key": "UK43-20261219-Z6",
+      "title": "Coastal vertex barrier anchor",
+      "definition": "A sea vertex can anchor a hexside barrier provided the connection does not cross a river boundary.",
+      "section": "7.5.2",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "system": "Ukraine '43",
+      "edition": "May 2017 second edition",
+      "category": "Operational",
+      "status": "provisional; canonical comparison pending"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "UK43-20261219-Z6",
+      "target": "UK43-20261219-Z2",
+      "predicate": "similar",
+      "section": "7.5",
+      "source_url": "https://gmtwebsiteassets.s3-us-west-2.amazonaws.com/uk43/Ukraine43-Rules_May2017.pdf#page=7",
+      "status": "candidate relationship"
+    }
+  ],
+  "edition_observations": []
+}
