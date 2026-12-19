@@ -1,0 +1,78 @@
+{
+  "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+  "publication_date": "2026-11-26",
+  "candidates": [
+    {
+      "id": "OPR-20261219-O1",
+      "name": "Nearest-target offensive eligibility",
+      "definition": "Offensive army abilities require shooting or charging the nearest legal opponent.",
+      "section": "Armies General",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    },
+    {
+      "id": "OPR-20261219-O2",
+      "name": "Stationary defensive eligibility",
+      "definition": "Defensive or morale army abilities depend on remaining stationary during activation.",
+      "section": "Armies General",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    },
+    {
+      "id": "OPR-20261219-O3",
+      "name": "External displacement immunity",
+      "definition": "Immobile units cannot voluntarily move or be displaced.",
+      "section": "Core Rules",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "clarification"
+    },
+    {
+      "id": "OPR-20261219-O4",
+      "name": "Deployment-zone initiative authority",
+      "definition": "In tournament scenario four the zone A player selects the first player each round.",
+      "section": "Expansions",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    },
+    {
+      "id": "OPR-20261219-O5",
+      "name": "Target-priority bonus hits",
+      "definition": "DAO/SCD shooting generates additional hits on sixes against the nearest enemy.",
+      "section": "Armies General",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    },
+    {
+      "id": "OPR-20261219-O6",
+      "name": "Mission durability threshold",
+      "definition": "Monster Hunter target threshold changes from Tough(9+) to Tough(6+).",
+      "section": "Advanced Rules",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    },
+    {
+      "id": "OPR-20261219-O7",
+      "name": "Uniform secondary mission reward",
+      "definition": "Tournament side missions award three victory points each.",
+      "section": "Expansions",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available",
+      "edition": "3.6.1",
+      "status": "provisional"
+    }
+  ],
+  "relationships": [
+    {
+      "from": "OPR-20261219-O5",
+      "to": "OPR-20261219-O1",
+      "predicate": "similar",
+      "status": "provisional",
+      "source": "https://onepagerules.com/news/v3-6-1-hotfix-is-now-available"
+    }
+  ]
+}
